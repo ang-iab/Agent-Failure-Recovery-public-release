@@ -8,9 +8,11 @@ Only the available prefix is used. Neutral is a supplied class, not uncertainty.
 This is offline detection research, not an agent-repair system.
 
 Read [the final paper](paper/final_report.pdf), [reproduction instructions](docs/REPRODUCING.md),
+[all reported results and their commands](docs/REPORTED_RESULTS.md),
 [artifact inventory](docs/ARTIFACTS.md), and [publication handoff](docs/PUBLICATION_HANDOFF.md).
 Published repository: [Agent-Failure-Recovery-public-release](https://github.com/ang-iab/Agent-Failure-Recovery-public-release).
-Use the annotated `csci467-final` tag for the verified submission version.
+Use the annotated `csci467-final-v1.1` tag for the revised submission version.
+The original `csci467-final` tag remains available unchanged.
 
 ## Findings and models
 
@@ -59,6 +61,7 @@ python3.10 -m venv .venv
 .venv/bin/python -m pip install --no-build-isolation --no-deps .
 .venv/bin/python -m pytest -q -p no:cacheprovider
 .venv/bin/python -m agent_error.release tables
+.venv/bin/python scripts/check_reproduction_map.py
 bash scripts/build_paper.sh
 .venv/bin/python scripts/package_paper.py
 ```

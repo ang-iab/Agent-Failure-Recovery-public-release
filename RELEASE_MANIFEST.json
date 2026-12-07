@@ -5,7 +5,7 @@
   "source_commit": "3b551b0c34ab96b3ec04a76ceb1b7759e4a5f8b5",
   "source_working_tree": "clean at export; ignored assets inventoried separately",
   "original_source_remote": "https://github.com/ang-iab/Agent-Failure-Recovery",
-  "remote_candidate_available": "Public repository; initial main cloned anonymously; csci467-final identifies the verified submission version.",
+  "remote_candidate_available": "Public repository; csci467-final-v1.1 identifies the revised submission; original csci467-final remains unchanged.",
   "supplied_paper_sha256": "a4fe2156e839428040c5dd6501047cb0fb5f2926e879fc80a1da17e06b05e39e",
   "external_artifact_inventory": "manifests/external_artifacts.json",
   "excluded": [
@@ -37,8 +37,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6004,
-      "sha256": "459cfdfaab5355650d1eafdab7eb9e5cb5a606e0c29f6c20f4607f65439b2a36",
+      "bytes": 6190,
+      "sha256": "4ced4fdeedd78d289ed4e38861f745b28f80a3162fe439e907ffa8794254b14b",
       "source": "release-generated; see docs/RELEASE_CHANGES.md"
     },
     {
@@ -127,8 +127,8 @@
     },
     {
       "path": "docs/PUBLICATION_HANDOFF.md",
-      "bytes": 2542,
-      "sha256": "41c61481fc4d008cc6e531e5d5c642b7931577558350a16276204cd9ccce7adc",
+      "bytes": 2774,
+      "sha256": "9f06908f6590f1d6b1f79ff4bd642f3e6cb715098d6c0b8dcd3ea025358a2e83",
       "source": "release-generated; see docs/RELEASE_CHANGES.md"
     },
     {
@@ -138,10 +138,22 @@
       "source": "release-generated; see docs/RELEASE_CHANGES.md"
     },
     {
+      "path": "docs/REPORTED_RESULTS.md",
+      "source": "v1.1 publication documentation/validation; see docs/V1_1_REVISION.md",
+      "bytes": 34864,
+      "sha256": "7196193f22f1d90257d5f3afe40cd82ae8251801f8b45d68d47ed8db2d68b4c9"
+    },
+    {
       "path": "docs/REPRODUCING.md",
-      "bytes": 8508,
-      "sha256": "6d0230587d99fdb840fc838a6a22242861c049a6861b2ef55981c0d2d141b5be",
+      "bytes": 9474,
+      "sha256": "cd02b40f2dda357c7f66562a150ddf45fd3d5ab9f733426d4897d58833bb4da6",
       "source": "release-generated; see docs/RELEASE_CHANGES.md"
+    },
+    {
+      "path": "docs/V1_1_REVISION.md",
+      "source": "v1.1 publication documentation/validation; see docs/V1_1_REVISION.md",
+      "bytes": 4396,
+      "sha256": "65bcd62dc114833ef7a74e6df4d66ee3d715c8fc54d720e278d51b460686c6b5"
     },
     {
       "path": "docs/VERIFICATION.md",
@@ -190,6 +202,12 @@
       "unchanged_from_source": true
     },
     {
+      "path": "docs/reproduction_map.json",
+      "source": "v1.1 publication documentation/validation; see docs/V1_1_REVISION.md",
+      "bytes": 23129,
+      "sha256": "e54f65222a3e83c147a9575b385fbd403320b983dc52b49fae3afa3fec0ad04a"
+    },
+    {
       "path": "docs/review_scope.json",
       "bytes": 398,
       "sha256": "e763e52e7d3a6f8f688598efa22b5439913010a2d6a1a0f93a0a5ba8892c9110",
@@ -233,21 +251,21 @@
     },
     {
       "path": "paper/CSCI467_Final_Overleaf.zip",
-      "bytes": 30921,
-      "sha256": "ef325aa9227198820e3dabca70d227577f3faf9700e57a04c5afd6f74f753a2e",
+      "bytes": 30989,
+      "sha256": "2c8352ffaf53b11ae404b423188748fd29da799dab2121565f7b4bce8de0b69d",
       "source": "release-generated; see docs/RELEASE_CHANGES.md"
     },
     {
       "path": "paper/README.txt",
-      "bytes": 2095,
-      "sha256": "d42effd2bfce4fdcc1a91e1a881c9b0832f85b71357c248e962e6d8c8b40ddab",
+      "bytes": 2318,
+      "sha256": "d05ec0030b63767425e3a1d87b0bb687492c4c432db5c422e6d23d3b6e185594",
       "source": "supplied paper ZIP",
       "source_sha256": "ef159778efd0b7d4b15b194af19dee747a5d3506018dc411b85b5b0dfe0380c5"
     },
     {
       "path": "paper/final_report.pdf",
-      "bytes": 87595,
-      "sha256": "596c82d8ef7f2355aadf03caf63c99d9fee228208da1ef2115285aaeefe0955d",
+      "bytes": 87157,
+      "sha256": "c1c0bb7b926c7a2fb40a38465f5090094550c289e1fd15a7df1f59dfbd261a46",
       "source": "release-generated; see docs/RELEASE_CHANGES.md"
     },
     {
@@ -273,8 +291,8 @@
     },
     {
       "path": "paper/main.tex",
-      "bytes": 32978,
-      "sha256": "5219841d25b05c5f512e120d55345b4f3182904e18be6478b46ed575dec08529",
+      "bytes": 32775,
+      "sha256": "50d0624fcc36cb6118f29d2689f9c2da567d079bda4f2e2d9d240f34a48a3a4d",
       "source": "supplied paper ZIP",
       "source_sha256": "8152fb75cb47d189ebf05957118033176f82b1ac567b3e6b94b878a510118374"
     },
@@ -333,6 +351,42 @@
       "source_path": "results/data/summary.csv",
       "source_sha256": "9c771321aed47bf702be0bcdc4351820a19514e20d6036dc7411480f44d0af0d",
       "unchanged_from_source": true
+    },
+    {
+      "path": "reference_results/episode_relations/common_rate_development_contrast.json",
+      "source": "Original executed historical aggregate or analysis driver; exact recovery, no recomputation",
+      "source_path": "results/episode_relations/common_rate_development_contrast.json",
+      "source_sha256": "23ef0999235e713e1af09515e13f2e44677e74376f79fd9b1ad9d99a442fef8f",
+      "unchanged_from_source": true,
+      "bytes": 539,
+      "sha256": "23ef0999235e713e1af09515e13f2e44677e74376f79fd9b1ad9d99a442fef8f"
+    },
+    {
+      "path": "reference_results/episode_relations/nested_summary.csv",
+      "source": "Original executed historical aggregate or analysis driver; exact recovery, no recomputation",
+      "source_path": "results/episode_relations/nested_summary.csv",
+      "source_sha256": "9b6e2175a5bf309d6d0535316cfaaf8ab36443cfcbdfeda91e303d98aa52d2d9",
+      "unchanged_from_source": true,
+      "bytes": 13170,
+      "sha256": "9b6e2175a5bf309d6d0535316cfaaf8ab36443cfcbdfeda91e303d98aa52d2d9"
+    },
+    {
+      "path": "reference_results/episode_relations/paired_component_intervals.json",
+      "source": "Original executed historical aggregate or analysis driver; exact recovery, no recomputation",
+      "source_path": "results/episode_relations/paired_component_intervals.json",
+      "source_sha256": "877f00f2c97dbb73e20516c91b906b54f9a0de2119c5d3c45b1f733878e26a25",
+      "unchanged_from_source": true,
+      "bytes": 46923,
+      "sha256": "877f00f2c97dbb73e20516c91b906b54f9a0de2119c5d3c45b1f733878e26a25"
+    },
+    {
+      "path": "reference_results/episode_relations/promotion_manifest.json",
+      "source": "Original executed historical aggregate or analysis driver; exact recovery, no recomputation",
+      "source_path": "results/episode_relations/promotion_manifest.json",
+      "source_sha256": "c5f7cb9bd91052ae277275680fd3916d40770a10749054fb2867fe6847a64f77",
+      "unchanged_from_source": true,
+      "bytes": 11595,
+      "sha256": "c5f7cb9bd91052ae277275680fd3916d40770a10749054fb2867fe6847a64f77"
     },
     {
       "path": "reference_results/evidence_selection/development_summary.csv",
@@ -961,12 +1015,27 @@
       "source": "release-generated; see docs/RELEASE_CHANGES.md"
     },
     {
+      "path": "scripts/check_reproduction_map.py",
+      "source": "v1.1 publication documentation/validation; see docs/V1_1_REVISION.md",
+      "bytes": 9646,
+      "sha256": "d6ec2e5a18459911625e0f835e90dd5260c793084c470bb11fe81c11f78e7f63"
+    },
+    {
       "path": "scripts/download_encoder.py",
       "bytes": 983,
       "sha256": "1913b994082795310678cfa615fb2beb868bf3d17ef8ba794d069fd3bec660bf",
       "source_path": "scripts/download_encoder.py",
       "source_sha256": "1913b994082795310678cfa615fb2beb868bf3d17ef8ba794d069fd3bec660bf",
       "unchanged_from_source": true
+    },
+    {
+      "path": "scripts/evidence_additional_analyses.py",
+      "source": "Original executed historical aggregate or analysis driver; exact recovery, no recomputation",
+      "source_path": "scripts/evidence_additional_analyses.py",
+      "source_sha256": "612c0862dc5e62ed3d4aa06a0cdccb7ca39e326465d295c457aedb156935e221",
+      "unchanged_from_source": true,
+      "bytes": 1963,
+      "sha256": "612c0862dc5e62ed3d4aa06a0cdccb7ca39e326465d295c457aedb156935e221"
     },
     {
       "path": "scripts/package_paper.py",
@@ -1807,6 +1876,23 @@
       ],
       "scientific_implementation_or_values_changed": false,
       "paper_change": "Code footnote destination and concise clickable label only; Data link, table bodies, author and style preserved"
+    },
+    {
+      "scope": "v1.1 paper typography and complete reported-result command map",
+      "utc": "2026-12-07T07:18:37.423371+00:00",
+      "starting_public_commit": "a2a53ac819b3975d61cce3da774135d86e7f09d3",
+      "restored_historical_records": [
+        "scripts/evidence_additional_analyses.py",
+        "reference_results/episode_relations/nested_summary.csv",
+        "reference_results/episode_relations/paired_component_intervals.json",
+        "reference_results/episode_relations/common_rate_development_contrast.json",
+        "reference_results/episode_relations/promotion_manifest.json"
+      ],
+      "scientific_implementation_or_values_changed": false,
+      "five_numerical_table_bodies_unchanged": true,
+      "content_pages": 6,
+      "reference_pages": 1,
+      "record": "docs/V1_1_REVISION.md"
     }
   ],
   "publication_provenance": {
@@ -1820,5 +1906,13 @@
     "metadata_total_bytes": 8364,
     "license": "Existing MIT LICENSE, Copyright (c) 2026 Ang Qi, unchanged",
     "verification_rule": "Exact pushed commit must pass anonymous-clone inventory/report checks before annotated tagging"
+  },
+  "current_publication": {
+    "repository_url": "https://github.com/ang-iab/Agent-Failure-Recovery-public-release",
+    "tag": "csci467-final-v1.1",
+    "starting_public_main_commit": "a2a53ac819b3975d61cce3da774135d86e7f09d3",
+    "preserved_tag": "csci467-final",
+    "preserved_tag_commit": "a2a53ac819b3975d61cce3da774135d86e7f09d3",
+    "verification_rule": "Exact pushed commit must pass fresh anonymous-clone inventory/report/map checks before annotated tagging"
   }
 }

@@ -1,0 +1,1622 @@
+[
+  {
+    "actual_trained_seeds_left_right": [
+      3,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "Wh",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -0.00555851063829787,
+          0.02380952380952381
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.008706467661691537
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          0.006996648437203294,
+          0.041578779357201896
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.023090586145648313
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          -0.0034450420463142937,
+          0.028693165604846815
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.011841326228537596
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.011058451816745656,
+          0.007272859600370518
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.0013440860215053762
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          0.00813008130081301,
+          0.04774897411616157
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.02700617283950617
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          -0.022107192602039007,
+          -0.0030888562686539594
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.011695323473118358
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.008151281111603391,
+          0.009671531137452519
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.0007716049382716049
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          0.008457586436480388,
+          0.048978624270135176
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.02777777777777778
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "Wg",
+    "target": 0.1
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      3,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "E3",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -0.08125395352035204,
+          -0.012430397680471852
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.04353233830845771
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          -0.11180202647593951,
+          -0.041121026866230995
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.0734162226169331
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          -0.12637008381689233,
+          -0.05371279311310374
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.08762581409117821
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.0033872116840324164,
+          0.02753623188405797
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.01075268817204301
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          -0.12901388822779655,
+          -0.05250565338043962
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.08873456790123457
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          -0.020300285746812703,
+          0.05574521408831185
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.01502224652896067
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.014815731573157315,
+          0.0073504328756769
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.003086419753086421
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          -0.12628692371803307,
+          -0.04780876494023906
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.08487654320987655
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "Wh",
+    "target": 0.1
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      3,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "E3",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -0.06979319852941175,
+          -0.004028350837709455
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.03482587064676617
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          -0.08733579234972677,
+          -0.019283451607765408
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.05032563647128479
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          -0.11629447143477245,
+          -0.04210513281718412
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.07578448786264062
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.004830917874396135,
+          0.027118466807854187
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.009408602150537636
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          -0.09743955094991365,
+          -0.029705398684421645
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.06172839506172839
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          -0.028058852504593983,
+          0.040879250176357816
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.0033269230558423124
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.016116508597424622,
+          0.00975489230365115
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.002314814814814816
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          -0.09572658402203855,
+          -0.021404734988477774
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.05709876543209876
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "Wg",
+    "target": 0.1
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      1,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "L1",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -0.11429225985927016,
+          -0.019930966655059158
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.06467661691542288
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          -0.1634294304916873,
+          -0.06342247882162579
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.10953226761397278
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          -0.15816857811251855,
+          -0.06270858090711033
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.10597986974541147
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.03012240600030785,
+          0.022315357890017932
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.0026881720430107538
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          -0.175929186228482,
+          -0.07220893771571658
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.12191358024691357
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          0.011558668170624134,
+          0.07313846855018451
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.04101342058298089
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.010484396399271345,
+          0.024262267017611396
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.005401234567901235
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          -0.1829833641143962,
+          -0.07013860959173461
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.12422839506172843
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "Wh",
+    "target": 0.1
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      1,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "L1",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -0.10505836575875487,
+          -0.010487689393939402
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.055970149253731345
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          -0.13871329960229586,
+          -0.03807172173502233
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.08644168146832447
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          -0.14610932877907595,
+          -0.051544085426324424
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.0941385435168739
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.03231340019370763,
+          0.022495578400486372
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.00403225806451613
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          -0.1460018153380905,
+          -0.04354664890718654
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.09490740740740738
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          0.0016883696521832825,
+          0.05980160269414239
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.029318097109862534
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.013008447662601624,
+          0.03101314885683443
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.00617283950617284
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          -0.15355378540305015,
+          -0.041070021737426736
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.09645061728395064
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "Wg",
+    "target": 0.1
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      1,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "L1",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -0.07374662649846231,
+          0.026286001671695907
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.02114427860696518
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          -0.08861731284127088,
+          0.01452715250695023
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.03611604499703968
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          -0.061049794238683126,
+          0.020378803929971875
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.01835405565423326
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.04012812230835487,
+          0.006693608605275372
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.013440860215053765
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          -0.08779539606852865,
+          0.019767499901330553
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.03317901234567899
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          -0.005797591671088166,
+          0.04675757496042959
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.02599117405402022
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.007561185393697709,
+          0.02841450825825825
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.008487654320987656
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          -0.09778165896843727,
+          0.019974885696565862
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.03935185185185188
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "E3",
+    "target": 0.1
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      3,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "E3",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -0.0015675563186098483,
+          0.03464755077658303
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.014925373134328354
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          0.02180516050386022,
+          0.07946214560280182
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.05269390171699231
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          0.013677390076643802,
+          0.04561829615915832
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.02960331557134399
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          0.0,
+          0.007208186447316877
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.0026881720430107525
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          0.022216582064297795,
+          0.08989534421729392
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.056327160493827154
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          -0.016671847843721693,
+          0.010137083699764819
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.0019042324181662111
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          0.0015492501793619962,
+          0.03178532561955037
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.015432098765432098
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          0.028254079268832975,
+          0.10144997347183826
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.06558641975308643
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "E3_rel",
+    "target": 0.1
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      3,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "E3_nonrel",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -0.024692448632377968,
+          0.008584350864967888
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.007462686567164182
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          -0.009220349619682737,
+          0.028282695500022402
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.01006512729425696
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          -0.007705765279917818,
+          0.01585055008767461
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.004144464179988159
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.009010761734497146,
+          0.005376344086021505
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.0013440860215053762
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          -0.0032846834292885245,
+          0.0373785312264453
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.01697530864197531
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          -0.006981795734703756,
+          0.008874979862324944
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.0020506628442200823
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.004545454545454544,
+          0.005117901067100736
+        ],
+        "defined_replicates": 2000,
+        "difference": 2.3129646346357427e-18
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          -0.007538640170549714,
+          0.037509860443258394
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.014660493827160503
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "E3_rel",
+    "target": 0.1
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      3,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "E3",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          0.0012820512820512866,
+          0.047836511897076175
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.022388059701492536
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          0.02101434051881621,
+          0.06321106633652149
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.04262877442273535
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          0.012382543021857841,
+          0.04022336860205997
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.02545885139135583
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.001990079365079365,
+          0.012014742014742
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.004032258064516129
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          0.015069524311545587,
+          0.06110151104765501
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.03935185185185184
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          -0.01441881348171941,
+          0.003776564593074634
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.003954895262386293
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          0.0008438285811703509,
+          0.03355012559710096
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.015432098765432096
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          0.025251842751842748,
+          0.07532659201706275
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.05092592592592593
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "E3_nonrel",
+    "target": 0.1
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      3,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "Wg",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -0.024877090923336072,
+          0.010582010582010581
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.006218905472636815
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          -0.013581411600279534,
+          0.02181334820598624
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.005328596802841932
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          -0.01134132839364228,
+          0.025145692706482974
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.007104795737122568
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.010418030104712041,
+          0.004902412994718181
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.002688172043010755
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          -0.01608657651553094,
+          0.022853993703292875
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.003858024691358023
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          -0.014929527175798917,
+          0.03547471843694717
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.013399896608094744
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.0034276656069351413,
+          0.011338282271546084
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.003858024691358023
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          -0.011040607261116367,
+          0.02818044149338924
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.009259259259259273
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "Wg_T1w0.1",
+    "target": 0.1
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      3,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "Wh",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -0.08459644522144523,
+          -0.02445016445016447
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.05348258706467662
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          -0.04468279327368868,
+          -0.0024458171686730307
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.022498519834221437
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          -0.03684344448908531,
+          0.00101468761505613
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.017169923031379503
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.019139638113788087,
+          0.013514085151140985
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.0026881720430107525
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          -0.044675269263590014,
+          1.850371707708594e-17
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.02160493827160495
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          -0.022107192602039007,
+          -0.0030888562686539594
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.011695323473118358
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.01119869794288399,
+          0.0028938664460594447
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.003858024691358023
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          -0.04773425146177327,
+          0.0007288971103563492
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.02314814814814814
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "Wg",
+    "target": 0.2
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      3,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "E3",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -0.10291229385307346,
+          0.008862232728511775
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.04601990049751243
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          -0.10666818411734953,
+          -0.030682627336908894
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.06867969212551805
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          -0.1326530612244898,
+          -0.06067203145889609
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.09473060982830077
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.0077895363752977795,
+          0.035274302753116306
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.012096774193548385
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          -0.12523856223829274,
+          -0.04915365746198456
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.08719135802469136
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          -0.020300285746812703,
+          0.05574521408831185
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.01502224652896067
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.03539022616996729,
+          -0.002389613510738254
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.017746913580246916
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          -0.12383168638544316,
+          -0.035783762821324616
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.08101851851851853
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "Wh",
+    "target": 0.2
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      3,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "E3",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -0.15686974789915967,
+          -0.05074099176763898
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.09950248756218905
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          -0.13009918442067797,
+          -0.05941566575355298
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.09117821195973948
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          -0.15401168266966545,
+          -0.07486035997971946
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.11190053285968027
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.016326864078964925,
+          0.035177892668470545
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.009408602150537633
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          -0.14705946347207288,
+          -0.07432770001138045
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.10879629629629632
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          -0.028058852504593983,
+          0.040879250176357816
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.0033269230558423124
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.03940173873255547,
+          -0.0055010673927494095
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.02160493827160494
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          -0.14509932638263182,
+          -0.06701361670861108
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.10416666666666667
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "Wg",
+    "target": 0.2
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      1,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "L1",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -0.1361984485491798,
+          -0.02699518636786983
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.07960199004975124
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          -0.13031805913384858,
+          -0.03925463882073824
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.08288928359976315
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          -0.14062367262367265,
+          -0.05152490601503765
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.09177027827116636
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.024692885955262193,
+          0.033999323867477955
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.0053763440860215075
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          -0.14725615893219368,
+          -0.04750473398081974
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.0972222222222222
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          0.011558668170624134,
+          0.07313846855018451
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.04101342058298089
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.03324348607367475,
+          0.02980444899876177
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.0030864197530864196
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          -0.1534276171023159,
+          -0.048189874884151995
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.10030864197530866
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "Wh",
+    "target": 0.2
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      1,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "L1",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -0.2058481297905491,
+          -0.06597191548881037
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.13308457711442787
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          -0.15627684328515565,
+          -0.058479635600192745
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.10538780343398457
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          -0.16125494547910837,
+          -0.06256323624595472
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.10894020130254588
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.033672629377475186,
+          0.03687690385065994
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.002688172043010755
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          -0.17062518673753221,
+          -0.06758032128514069
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.11882716049382713
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          0.0016883696521832825,
+          0.05980160269414239
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.029318097109862534
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.034760443937119245,
+          0.02447383851274445
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.006944444444444443
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          -0.18003557520835609,
+          -0.06746150879866074
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.1234567901234568
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "Wg",
+    "target": 0.2
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      1,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "L1",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -0.10926876587210758,
+          0.042614799711142216
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.03358208955223881
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          -0.0653877064976815,
+          0.0363649096002037
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.01420959147424509
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          -0.04266166280988662,
+          0.04968461513110703
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.0029603315571343955
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.030864950316169842,
+          0.01427526547713644
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.006720430107526878
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          -0.06313067744418785,
+          0.04527305737109654
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.010030864197530834
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          -0.005797591671088166,
+          0.04675757496042959
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.02599117405402022
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.0163686136055466,
+          0.04850617468049615
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.014660493827160496
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          -0.07679951835044978,
+          0.0364899072917351
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.019290123456790136
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "E3",
+    "target": 0.2
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      3,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "E3",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          0.01953825828226309,
+          0.08743266286865868
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.05223880597014926
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          0.052557681711531204,
+          0.098635796163886
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.0769686204854944
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          0.04009956585452702,
+          0.08140318627450978
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.05920663114268798
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.004695836000853609,
+          0.013268656716417901
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.004032258064516128
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          0.04686720482261641,
+          0.10125838876570581
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.07484567901234568
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          -0.016671847843721693,
+          0.010137083699764819
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.0019042324181662111
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.0025260598310470456,
+          0.020080738755437547
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.008487654320987659
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          0.05864044737807114,
+          0.12108720254808741
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.0910493827160494
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "E3_rel",
+    "target": 0.2
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      3,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "E3_nonrel",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -0.0032691932494390763,
+          0.0467578259373925
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.022388059701492536
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          0.027265477965438854,
+          0.0676759367233601
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.047957371225577285
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          0.023892507390983014,
+          0.061528319550631934
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.0408525754884547
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.007093720512586366,
+          0.014370939530234867
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.00403225806451613
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          0.026905316677109447,
+          0.07493567717411151
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.05169753086419754
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          -0.006981795734703756,
+          0.008874979862324944
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.0020506628442200823
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.003988808952837734,
+          0.01187648456057007
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.003858024691358028
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          0.03434635938744834,
+          0.0858489736231597
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.060956790123456804
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "E3_rel",
+    "target": 0.2
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      3,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "E3",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          -2.3129646346356113e-19,
+          0.0654556087187666
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.02985074626865672
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          0.008913906292117295,
+          0.04815217391304347
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.029011249259917105
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          0.0019454308488534734,
+          0.03624757634085635
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.018354055654233276
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.010558667911609086,
+          0.0113836840085139
+        ],
+        "defined_replicates": 2000,
+        "difference": -2.3129646346357427e-18
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          0.002264078647749155,
+          0.043239830903083414
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.02314814814814814
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          -0.01441881348171941,
+          0.003776564593074634
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.003954895262386293
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.006210106382978721,
+          0.016781538380607263
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.004629629629629632
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          0.007090795112183978,
+          0.05258912614458913
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.030092592592592598
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "E3_nonrel",
+    "target": 0.2
+  },
+  {
+    "actual_trained_seeds_left_right": [
+      3,
+      3
+    ],
+    "bootstrap_seed": 947,
+    "conditional_note": "Fixed fitted models and seeds; adaptive dataset reuse and selection not corrected. No probability ensemble.",
+    "estimand": "mean seed-specific metric difference, right minus left, within each paired component resample",
+    "left": "Wg",
+    "metrics": {
+      "clean_trajectory_far": {
+        "ci95_percentile": [
+          0.013465985152732143,
+          0.07002801120448178
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.04104477611940298
+      },
+      "episode_detection_rate": {
+        "ci95_percentile": [
+          -0.004417684857196651,
+          0.03398634209046355
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.014801657785671996
+      },
+      "episode_onset_recall": {
+        "ci95_percentile": [
+          -0.014351152813728316,
+          0.026956741289345224
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.006512729425695668
+      },
+      "exit_false_alarm_rate": {
+        "ci95_percentile": [
+          -0.018184789067142007,
+          0.0058077935006755265
+        ],
+        "defined_replicates": 2000,
+        "difference": -0.0053763440860215075
+      },
+      "first_episode_detection_rate": {
+        "ci95_percentile": [
+          -0.009301566340192942,
+          0.036449286011707924
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.013117283950617278
+      },
+      "macro_f1": {
+        "ci95_percentile": [
+          -0.014929527175798917,
+          0.03547471843694717
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.013399896608094744
+      },
+      "premature_alarm_trajectory_rate": {
+        "ci95_percentile": [
+          -0.007792715097402596,
+          0.01070663811563169
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.0015432098765432098
+      },
+      "strict_erroneous_trajectory_detection": {
+        "ci95_percentile": [
+          -0.005234382749621173,
+          0.0398389696490481
+        ],
+        "defined_replicates": 2000,
+        "difference": 0.01697530864197531
+      }
+    },
+    "n_groups": 129,
+    "replicates": 2000,
+    "resampling_unit": "complete task/duplicate component",
+    "right": "Wg_T1w0.1",
+    "target": 0.2
+  }
+]

@@ -6,6 +6,21 @@ Run from the repository root, with `PYTHONPATH` unset. Use the README installati
 Do not mix regenerated checkpoints with archived hashes. Never execute the legacy
 all-split preprocessing or original-test experiment commands.
 
+## Reported results and reproduction commands
+
+The complete [paper-to-workflow map](REPORTED_RESULTS.md) covers every historical
+and final numerical comparison quoted in the paper: initial M0/M1/M2, archived
+Table 2 and its interval, nested Wh/Wg, relations/counts, monitoring selection,
+Table 3, Table 4 and Table 5. It lists exact ordered commands, configuration and
+cache prerequisites, output paths, historical execution evidence and remaining
+external-artifact limitations. Table 1 is an architecture definition.
+
+Use **csci467-final-v1.1** for these instructions. The original `csci467-final`
+tag remains unchanged. Historical and modern chains use separate fresh checkouts;
+the cache-only shortlist below cannot replace the earlier promoted shortlist.
+Saved-table rebuilding is not experimental regeneration. See the map's safe
+manifest-compatibility step before using the original baseline training CLI.
+
 ## Level 1: format saved aggregates and compile
 
 ```bash
@@ -75,7 +90,7 @@ checks permitted processed hashes, and retains only allowed raw train/dev rows i
 this full conversion were not executed during packaging; only synthetic
 metadata-before-decoding tests were run. An operator who must avoid downloading
 any protected bytes should instead use an author-approved filtered train/dev
-bundle. No raw release is redistributed in this candidate.
+bundle. No raw release is redistributed in this repository.
 
 ### Frozen representations
 
@@ -113,6 +128,7 @@ L1/GRU/Wh reference stage and its frozen F/M selections (33 banks), including th
 .venv/bin/python -m agent_error.monitoring.banks --device cpu
 .venv/bin/python -m agent_error.monitoring.evaluate calibrate --device cpu
 .venv/bin/python -m agent_error.monitoring.evaluate outer --device cpu
+.venv/bin/python -m agent_error.monitoring.analysis
 AFR_PYTHON=.venv/bin/python bash scripts/retrain_final.sh
 AFR_PYTHON=.venv/bin/python bash scripts/retrain_five_seed.sh
 ```

@@ -1,0 +1,22 @@
+{
+  "ci95_percentile": [
+    -0.02504709966784077,
+    0.028024139713280095
+  ],
+  "difference": 0.006064304089030618,
+  "estimand": "mean of seed-specific macro-F1 differences (right minus left)",
+  "learning_rate": 0.001,
+  "left": "Wh",
+  "n_groups": 30,
+  "note": "Conditional on fixed trained seeds; not a seed ensemble or correction for selection.",
+  "replicates": 2000,
+  "resampling_unit": "complete leakage_group_id",
+  "right": "Wg",
+  "seed": 947,
+  "seeds": [
+    467,
+    468,
+    469
+  ],
+  "training_seeds_per_method": 3
+}

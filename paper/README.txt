@@ -29,3 +29,7 @@ The project's own code uses the existing MIT license (Copyright 2026 Ang Qi).
 Instructor-template and other third-party notices remain unchanged. This package
 contains paper sources only; external checkpoint/cache artifacts are not hosted
 with it. Publication does not submit materials to the course portal.
+
+Submission source version: csci467-final-v1.1. The original csci467-final tag is
+preserved. Complete experiment/result mapping: docs/REPORTED_RESULTS.md in the
+public repository. This flat package only rebuilds the paper.

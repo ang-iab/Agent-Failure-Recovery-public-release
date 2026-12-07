@@ -1,0 +1,370 @@
+{
+  "version": "csci467-final-v1.1",
+  "table_1": "architecture definitions; no experiment command",
+  "documentation": "docs/REPORTED_RESULTS.md",
+  "default_device": "cpu",
+  "experiment_commands_executed_in_revision": false,
+  "full_fresh_environment_retraining_verified": false,
+  "original_test_locked": true,
+  "groups": [
+    {
+      "id": 1,
+      "paper": "Section 5 initial development scores",
+      "stage": "midterm",
+      "configs": [
+        "configs/midterm.json"
+      ],
+      "saved": [
+        "reference_results/midterm/main_results.csv",
+        "reference_results/midterm/hyperparameters.csv",
+        "reference_results/data/processed_manifest.json"
+      ],
+      "commands": [
+        ".venv/bin/python -m agent_error.experiment train --config configs/midterm.json --data data/processed --output results/reproduced_midterm --models artifacts/reproduced_midterm"
+      ],
+      "prerequisites": [
+        "Verified permitted train/dev hashes",
+        "Safe copy of processed_manifest.json to data/processed/manifest.json; refuse conflicts",
+        "Fresh output/models paths"
+      ],
+      "outputs": [
+        "results/reproduced_midterm/main_results.csv",
+        "results/reproduced_midterm/hyperparameters.csv",
+        "results/reproduced_midterm/selection.json"
+      ],
+      "saved_sha256": {
+        "reference_results/midterm/main_results.csv": "4362530aaca674aa3d16b0dca56882830a6a745c476dd568ec43c7dd503aee0a",
+        "reference_results/midterm/hyperparameters.csv": "e1ec452c0dd637ecc9315618be3db8a8fcb893fca7f3337549b3fd6916870ff0",
+        "reference_results/data/processed_manifest.json": "366e9d1ad56638a62eed608568f3db87dccbbdc9c9732b53639bbe569b94de76"
+      },
+      "execution_status": "Historical experiment executed; public CPU command sequence inspected only in v1.1; no experimental regeneration in this revision."
+    },
+    {
+      "id": 2,
+      "paper": "Table 2 and Wh-Wc development interval",
+      "stage": "evidence_selection",
+      "configs": [
+        "configs/evidence_selection.json",
+        "configs/history_models.json",
+        "configs/evidence_focused_contrasts.json"
+      ],
+      "saved": [
+        "reference_results/evidence_selection/development_summary.csv",
+        "reference_results/evidence_selection/selection_table.csv",
+        "reference_results/evidence_selection/focused_development_intervals.json",
+        "reference_results/evidence_selection/frozen_shortlist.json"
+      ],
+      "commands": [
+        ".venv/bin/python -m agent_error.evidence.runner sanity --device cpu",
+        ".venv/bin/python -m agent_error.evidence.runner screen --device cpu --families L0 L1 D0 D1 H0 H1 Qonly AOonly Structure DomainDiagnostic",
+        ".venv/bin/python -m agent_error.evidence.runner screen --device cpu --families E1 E2 E3 RPool QPool W0 Wc Wh Wg",
+        ".venv/bin/python -m agent_error.evidence.joint packets --device cpu",
+        ".venv/bin/python -m agent_error.evidence.joint encode --device cpu",
+        ".venv/bin/python -m agent_error.evidence.joint sanity --device cpu",
+        ".venv/bin/python -m agent_error.evidence.runner screen --families J --device cpu",
+        ".venv/bin/python -m agent_error.evidence.runner promote",
+        ".venv/bin/python -m agent_error.evidence.runner seeds --device cpu",
+        ".venv/bin/python -m agent_error.evidence.runner ablations --device cpu",
+        ".venv/bin/python -m agent_error.evidence.analysis",
+        ".venv/bin/python scripts/evidence_additional_analyses.py"
+      ],
+      "prerequisites": [
+        "Fixed evidence partitions copied from manifests, avoiding missing fold_manifest fallback",
+        "Full component and message/token/provenance caches",
+        "Historical H/W/J screen and true promoted shortlist, not cache-registry placeholder",
+        "Copy configs/evidence_focused_contrasts.json to runtime focused_contrasts.json",
+        "Component embedding manifests and joint_encoding_cost.json for original focused driver"
+      ],
+      "outputs": [
+        "results/evidence_selection/development_summary.csv",
+        "results/evidence_selection/focused_development_intervals.json",
+        "results/evidence_selection/frozen_shortlist.json"
+      ],
+      "saved_sha256": {
+        "reference_results/evidence_selection/development_summary.csv": "7596d93746ffe86e00349e02f3ad73429121dd214e07719a99b23ab77678a310",
+        "reference_results/evidence_selection/selection_table.csv": "e94327920d405cd70b07c9c91ef0c08ed9a254b581fd3d8cb3f9c60eadaebf95",
+        "reference_results/evidence_selection/focused_development_intervals.json": "2c30ff7c068bd952d9d5340f3131590a7f03e5b01d1d78ade5623454dc555121",
+        "reference_results/evidence_selection/frozen_shortlist.json": "849e4e70e85d0eccc3eafbc3f593f9fa74332f4f0cbde8d896b35c176276b1b7"
+      },
+      "execution_status": "Historical experiment executed; public CPU command sequence inspected only in v1.1; no experimental regeneration in this revision."
+    },
+    {
+      "id": 3,
+      "paper": "Section 5 earlier nested Wh/Wg and common-rate contrast",
+      "stage": "episode_relations",
+      "configs": [
+        "configs/episode_relations.json"
+      ],
+      "saved": [
+        "reference_results/episode_relations/nested_summary.csv",
+        "reference_results/episode_relations/paired_component_intervals.json",
+        "reference_results/episode_relations/common_rate_development_contrast.json"
+      ],
+      "commands": [
+        ".venv/bin/python -m agent_error.evidence.runner outer --device cpu",
+        ".venv/bin/python -m agent_error.evidence.analysis",
+        ".venv/bin/python -m agent_error.episodes.reanalysis",
+        ".venv/bin/python -m agent_error.episodes.runs baselines --device cpu",
+        ".venv/bin/python -m agent_error.episodes.runs common_dev --device cpu",
+        ".venv/bin/python -m agent_error.episodes.analysis"
+      ],
+      "prerequisites": [
+        "Section 2 full evidence screen/shortlist",
+        "Actual hand-computed test log before reanalysis",
+        "Old authorized outer run closure with checkpoint files and calibration/metric sidecars",
+        "Reanalysis-generated metric_version_manifest and L1 fixed prediction reference",
+        "Complete section 4 before supplement for common-rate interval"
+      ],
+      "outputs": [
+        "results/episode_relations/nested_summary.csv",
+        "results/episode_relations/nested_selection.csv",
+        "results/episode_relations/paired_component_intervals.json"
+      ],
+      "saved_sha256": {
+        "reference_results/episode_relations/nested_summary.csv": "9b6e2175a5bf309d6d0535316cfaaf8ab36443cfcbdfeda91e303d98aa52d2d9",
+        "reference_results/episode_relations/paired_component_intervals.json": "877f00f2c97dbb73e20516c91b906b54f9a0de2119c5d3c45b1f733878e26a25",
+        "reference_results/episode_relations/common_rate_development_contrast.json": "23ef0999235e713e1af09515e13f2e44677e74376f79fd9b1ad9d99a442fef8f"
+      },
+      "execution_status": "Historical experiment executed; public CPU command sequence inspected only in v1.1; no experimental regeneration in this revision."
+    },
+    {
+      "id": 4,
+      "paper": "Section 5 relation-count and transition findings",
+      "stage": "episode_relations",
+      "configs": [
+        "configs/episode_relations.json"
+      ],
+      "saved": [
+        "reference_results/episode_relations/nested_summary.csv",
+        "reference_results/episode_relations/paired_component_intervals.json",
+        "reference_results/episode_relations/promotion_manifest.json"
+      ],
+      "commands": [
+        ".venv/bin/python -m agent_error.episodes.relations",
+        ".venv/bin/python -m agent_error.episodes.sanity --device cpu",
+        ".venv/bin/python -m agent_error.episodes.continuation screen --device cpu",
+        ".venv/bin/python -m agent_error.episodes.continuation promote",
+        ".venv/bin/python -m agent_error.episodes.continuation nested --device cpu",
+        ".venv/bin/python -m agent_error.episodes.analysis",
+        ".venv/bin/python -m agent_error.episodes.supplement"
+      ],
+      "prerequisites": [
+        "Section 3: 27 baseline choices and common-dev runs",
+        "V1 relation cache/rules and real extension_sanity.json",
+        "All 12 screen configurations before promotion"
+      ],
+      "outputs": [
+        "results/episode_relations/promotion_manifest.json",
+        "results/episode_relations/nested_summary.csv",
+        "results/episode_relations/paired_component_intervals.json",
+        "results/episode_relations/common_rate_development_contrast.json"
+      ],
+      "saved_sha256": {
+        "reference_results/episode_relations/nested_summary.csv": "9b6e2175a5bf309d6d0535316cfaaf8ab36443cfcbdfeda91e303d98aa52d2d9",
+        "reference_results/episode_relations/paired_component_intervals.json": "877f00f2c97dbb73e20516c91b906b54f9a0de2119c5d3c45b1f733878e26a25",
+        "reference_results/episode_relations/promotion_manifest.json": "c5f7cb9bd91052ae277275680fd3916d40770a10749054fb2867fe6847a64f77"
+      },
+      "execution_status": "Historical experiment executed; public CPU command sequence inspected only in v1.1; no experimental regeneration in this revision."
+    },
+    {
+      "id": 5,
+      "paper": "Section 5 historical +5.98 pp monitoring-selection contrast",
+      "stage": "monitoring_selection",
+      "configs": [
+        "configs/monitoring_selection.json",
+        "configs/history_models.json"
+      ],
+      "saved": [
+        "reference_results/monitoring_selection/pooled_summary.csv",
+        "reference_results/monitoring_selection/paired_intervals.json",
+        "reference_results/monitoring_selection/selection_diagnostics.csv"
+      ],
+      "commands": [
+        ".venv/bin/python -m agent_error.release cache-registry",
+        ".venv/bin/python -m agent_error.monitoring.banks --device cpu",
+        ".venv/bin/python -m agent_error.monitoring.evaluate calibrate --device cpu",
+        ".venv/bin/python -m agent_error.monitoring.evaluate outer --device cpu",
+        ".venv/bin/python -m agent_error.monitoring.analysis"
+      ],
+      "prerequisites": [
+        "Modern clone with init memberships and pinned component/memory caches",
+        "33 full common banks; F/M same checkpoints",
+        "Global S freeze then global C freeze",
+        "Do not use monitoring.initialize requiring private old preservation metadata"
+      ],
+      "outputs": [
+        "results/monitoring_selection/pooled_summary.csv",
+        "results/monitoring_selection/paired_intervals.json",
+        "results/monitoring_selection/selection_diagnostics.csv"
+      ],
+      "saved_sha256": {
+        "reference_results/monitoring_selection/pooled_summary.csv": "be2e806a9eceeffef1c40e3b8719c6f1023edca1bc36cd397ceca9d74fbe16bf",
+        "reference_results/monitoring_selection/paired_intervals.json": "56c11ab1abed7ec6ea9db81f4779c023d2c28fd53ddadb76324edaf805963f7a",
+        "reference_results/monitoring_selection/selection_diagnostics.csv": "4aafaa2fce6d4f004a6bad7bf6a986fdfa81180facf675430cce2190177906c9"
+      },
+      "execution_status": "Historical experiment executed; public CPU command sequence inspected only in v1.1; no experimental regeneration in this revision."
+    },
+    {
+      "id": 6,
+      "paper": "Table 3 new development search",
+      "stage": "final_consistency",
+      "configs": [
+        "configs/final_consistency/protocol.json"
+      ],
+      "saved": [
+        "reference_results/final_consistency/development_banks/screen__Wh__seed467__rate0.0003/complete.json",
+        "reference_results/final_consistency/development_banks/screen__Wh__seed467__rate0.001/complete.json",
+        "reference_results/final_consistency/development_banks/screen__Wh_both__seed467__rate0.0003/complete.json",
+        "reference_results/final_consistency/development_banks/screen__Wh_both__seed467__rate0.001/complete.json",
+        "reference_results/final_consistency/development_banks/screen__Wh_capacity__seed467__rate0.0003/complete.json",
+        "reference_results/final_consistency/development_banks/screen__Wh_capacity__seed467__rate0.001/complete.json",
+        "reference_results/final_consistency/development_banks/screen__Wh_counts__seed467__rate0.0003/complete.json",
+        "reference_results/final_consistency/development_banks/screen__Wh_counts__seed467__rate0.001/complete.json",
+        "reference_results/final_consistency/development_banks/screen__Wh_revision__seed467__rate0.0003/complete.json",
+        "reference_results/final_consistency/development_banks/screen__Wh_revision__seed467__rate0.001/complete.json",
+        "reference_results/final_consistency/development_banks/screen__Wh_schema__seed467__rate0.0003/complete.json",
+        "reference_results/final_consistency/development_banks/screen__Wh_schema__seed467__rate0.001/complete.json",
+        "reference_results/final_consistency/development_selection.tex"
+      ],
+      "commands": [
+        ".venv/bin/python -m agent_error.release init",
+        ".venv/bin/python -m agent_error.final_consistency.features",
+        ".venv/bin/python -m agent_error.final_consistency.banks --sanity",
+        ".venv/bin/python -m agent_error.final_consistency.prepare",
+        ".venv/bin/python scripts/run_final_banks.py"
+      ],
+      "prerequisites": [
+        "Section 5 reference L1/GRU bank/source/data/checkpoint/S-probability closure",
+        "Pinned raw train/dev allowed prefixes and frozen embeddings",
+        "Feature signature and fixed membership checks; no fake aggregate-only reference banks"
+      ],
+      "outputs": [
+        "results/final_consistency/feature_manifest.json",
+        "results/final_consistency/applicability_audit.csv",
+        "results/final_consistency/banks/screen__*/complete.json",
+        "results/final_consistency/protocol_freeze.json"
+      ],
+      "saved_sha256": {
+        "reference_results/final_consistency/development_banks/screen__Wh__seed467__rate0.0003/complete.json": "40e3848f332d466d618f9c60bd51562c3a8c0b65b1af46a6469aa77dd6428773",
+        "reference_results/final_consistency/development_banks/screen__Wh__seed467__rate0.001/complete.json": "d99689e1d00b6eb51310b0e62b1bbb6abed2e9a04508de9ca9f5260c691b313b",
+        "reference_results/final_consistency/development_banks/screen__Wh_both__seed467__rate0.0003/complete.json": "fa5430510b9f9a33b4d6aa46b16e43451a99678de0142683dc6a6958d8b5edfa",
+        "reference_results/final_consistency/development_banks/screen__Wh_both__seed467__rate0.001/complete.json": "0915746e629e1ea87c40ba8a613be06ac1701e5a419fb5a45e515b6bef32af9a",
+        "reference_results/final_consistency/development_banks/screen__Wh_capacity__seed467__rate0.0003/complete.json": "03d0bceaa8619edf4ffdf2ed38b585b2f17d17d5033c9f193f1d1375308baaa7",
+        "reference_results/final_consistency/development_banks/screen__Wh_capacity__seed467__rate0.001/complete.json": "cce6c55b706712d72cd1f0ddf4a293d0a21da8140f804cd160dd067374a916e7",
+        "reference_results/final_consistency/development_banks/screen__Wh_counts__seed467__rate0.0003/complete.json": "d242e1f4835bab107ced3063fa9d08667c5ff3b44e305bf15520929c2ba91e1f",
+        "reference_results/final_consistency/development_banks/screen__Wh_counts__seed467__rate0.001/complete.json": "d9de8c909351197c6baeb8b4dc6114b4ff83b60bb18672d4f6b15c11a7fec54c",
+        "reference_results/final_consistency/development_banks/screen__Wh_revision__seed467__rate0.0003/complete.json": "1cd70e0f82e7f97f451cac19af1250e916a8f04007e8a17f3e35152191561037",
+        "reference_results/final_consistency/development_banks/screen__Wh_revision__seed467__rate0.001/complete.json": "bb5751763e66a9ea2684ff2deeb89fcb57e0746f7b96489b960eb19053f36b0c",
+        "reference_results/final_consistency/development_banks/screen__Wh_schema__seed467__rate0.0003/complete.json": "0676ba0e86c87d936ffcf404c505ca7764a960bf1c430f8053ad9645af4ea9aa",
+        "reference_results/final_consistency/development_banks/screen__Wh_schema__seed467__rate0.001/complete.json": "55429bf8edcc6cf4b43bf9764a5543e3ebb317c4317e1810a2532b1bd0af22f7",
+        "reference_results/final_consistency/development_selection.tex": "7de3f34e5fd49c346e322b16e9aac272b35735284615d6c299959559b612a72d"
+      },
+      "execution_status": "Historical experiment executed; public CPU command sequence inspected only in v1.1; no experimental regeneration in this revision."
+    },
+    {
+      "id": 7,
+      "paper": "Table 4 and three-seed diagnostics",
+      "stage": "final_consistency",
+      "configs": [
+        "configs/final_consistency/protocol.json"
+      ],
+      "saved": [
+        "reference_results/final_consistency/pooled_summary.csv",
+        "reference_results/final_consistency/pooled_seed_metrics.csv",
+        "reference_results/final_consistency/paired_intervals.json",
+        "reference_results/final_consistency/per_class.csv",
+        "reference_results/final_consistency/subset_metrics.csv",
+        "reference_results/final_consistency/domain_metrics.csv",
+        "reference_results/final_consistency/selection_diagnostics.csv",
+        "reference_results/final_consistency/cost_summary.json",
+        "reference_results/final_consistency/verification.json"
+      ],
+      "commands": [
+        ".venv/bin/python -m agent_error.final_consistency.evaluate select",
+        ".venv/bin/python -m agent_error.final_consistency.evaluate calibrate",
+        ".venv/bin/python -m agent_error.final_consistency.evaluate outer",
+        ".venv/bin/python -m agent_error.final_consistency.analysis"
+      ],
+      "prerequisites": [
+        "Section 6: 120 Wh banks and 15 verified L1/GRU reference banks",
+        "Freeze S choices before C, freeze C thresholds before E"
+      ],
+      "outputs": [
+        "results/final_consistency/pooled_summary.csv",
+        "results/final_consistency/paired_intervals.json",
+        "results/final_consistency/per_class.csv",
+        "results/final_consistency/subset_metrics.csv",
+        "results/final_consistency/domain_metrics.csv",
+        "results/final_consistency/selection_diagnostics.csv"
+      ],
+      "saved_sha256": {
+        "reference_results/final_consistency/pooled_summary.csv": "e45c52401102f05dfcb8746d66a37ea70cbcd067109d786a56a4f5c38af970af",
+        "reference_results/final_consistency/pooled_seed_metrics.csv": "cc3e206bef04ead3d8ac7081a87f2ba6615f1a05e6235bf364e2ccf15e07aa72",
+        "reference_results/final_consistency/paired_intervals.json": "9de4e428614e1ddd4716415eff418b20002980570ae11451adc0dd14baccb5f0",
+        "reference_results/final_consistency/per_class.csv": "f66c25abbed7750f9d5ce46e87736eca1c7d989e60945b832b88ce407ef1c184",
+        "reference_results/final_consistency/subset_metrics.csv": "118dbbe6f875cfe5b791cbd1cc6e7fca99236729088b99459f57bc11e622670d",
+        "reference_results/final_consistency/domain_metrics.csv": "902298598325379ab4822d525011351f2816377aabc1f376321e4608f1421b3a",
+        "reference_results/final_consistency/selection_diagnostics.csv": "f5f07389c3d3140b4fc97454001c354db0fbd75172bc6fc2f62e88e5af5628da",
+        "reference_results/final_consistency/cost_summary.json": "5a771b1fc2b58dfd78c711616c6a65eb0f39fa3b3b6d666919aebe58de474cc5",
+        "reference_results/final_consistency/verification.json": "960de8d80401b78fecd78c134e4a7f6f4649ae528af21f1d7455d265b755ea4d"
+      },
+      "execution_status": "Historical experiment executed; public CPU command sequence inspected only in v1.1; no experimental regeneration in this revision."
+    },
+    {
+      "id": 8,
+      "paper": "Table 5, post hoc five-seed intervals and monitoring",
+      "stage": "five_seed_robustness",
+      "configs": [
+        "configs/five_seed_robustness.json"
+      ],
+      "saved": [
+        "reference_results/five_seed_robustness/pooled_summary.csv",
+        "reference_results/five_seed_robustness/paired_intervals.json",
+        "reference_results/five_seed_robustness/three_vs_five_summary.csv",
+        "reference_results/five_seed_robustness/three_vs_five_intervals.json",
+        "reference_results/five_seed_robustness/tables.md",
+        "reference_results/five_seed_robustness/summary.md",
+        "reference_results/five_seed_robustness/cost_summary.json"
+      ],
+      "commands": [
+        ".venv/bin/python -m agent_error.five_seed_robustness.runner preflight",
+        ".venv/bin/python -m agent_error.five_seed_robustness.runner train",
+        ".venv/bin/python -m agent_error.five_seed_robustness.runner select",
+        ".venv/bin/python -m agent_error.five_seed_robustness.runner calibrate",
+        ".venv/bin/python -m agent_error.five_seed_robustness.runner evaluate",
+        ".venv/bin/python -m agent_error.five_seed_robustness.analysis",
+        ".venv/bin/python scripts/summarize_five_seed_robustness.py"
+      ],
+      "prerequisites": [
+        "Section 7 complete outputs and 72 retained banks incl. every saved epoch",
+        "Runtime history frozen_manifest and evidence frozen_shortlist cache compatibility metadata",
+        "Exact feature/source/data hashes; 48-bank fixed extension only"
+      ],
+      "outputs": [
+        "results/five_seed_robustness/pooled_summary.csv",
+        "results/five_seed_robustness/paired_intervals.json",
+        "results/five_seed_robustness/three_vs_five_summary.csv",
+        "results/five_seed_robustness/three_vs_five_intervals.json",
+        "results/five_seed_robustness/tables.md"
+      ],
+      "saved_sha256": {
+        "reference_results/five_seed_robustness/pooled_summary.csv": "3492b4389c2eed25362420becd65c40fa42d7f59854ef7b1b40bc45c8fd68b1c",
+        "reference_results/five_seed_robustness/paired_intervals.json": "cdddfad079f5bb30a717e4f83925d00bf6177ef2c8f5274e3ece7dabb8ecc2f4",
+        "reference_results/five_seed_robustness/three_vs_five_summary.csv": "0bf776d1c88def597bae285f1883dfb752227454513659cf4b808b57dec22521",
+        "reference_results/five_seed_robustness/three_vs_five_intervals.json": "1ba26cd7e5def7a9711e7f979c2a9c9254b1ddb5dff0304d4c3c2226473d73f0",
+        "reference_results/five_seed_robustness/tables.md": "b1d8e4451f385575c200220d5dc0e2fa68ce58713b8846e952e410307fcf5991",
+        "reference_results/five_seed_robustness/summary.md": "b8bb1a4ba6b18945274f1fa99323e733d93b876332ef557dcc5dc1c3fe894ec7",
+        "reference_results/five_seed_robustness/cost_summary.json": "a20f71a9261b04b31bda8d781e4014108e7839bd73e7927c070547fa77e1345d"
+      },
+      "execution_status": "Historical experiment executed; public CPU command sequence inspected only in v1.1; no experimental regeneration in this revision."
+    }
+  ],
+  "qualitative_review_scope": "docs/review_scope.json",
+  "external_artifact_inventory": "manifests/external_artifacts.json",
+  "limitations": [
+    "Checkpoint/cache bundle is not publicly hosted.",
+    "Older evidence/episode run closure is not included in modern artifact profiles; regenerate the documented full historical chain or obtain a trusted author export.",
+    "Completed private human judgments are not automatically regenerable or distributed.",
+    "CPU retraining is not guaranteed byte-identical to historical CUDA fits."
+  ]
+}
