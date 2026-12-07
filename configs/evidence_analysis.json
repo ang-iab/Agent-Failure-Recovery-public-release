@@ -1,0 +1,31 @@
+{
+  "bootstrap_groups": 2000,
+  "calibration_targets": [
+    0.1,
+    0.2
+  ],
+  "delay": "first alarm at or after first incorrect, conditional mean plus missed count/rate; premature alarms separately; missed lower-bound delay uses remaining observed steps retrospectively",
+  "nested_models": "frozen shortlist plus L1,E1,E2,E3",
+  "original_test_authorized": false,
+  "outer_epoch_selection": "inner selection only",
+  "outer_threshold_selection": "inner calibration only",
+  "paired_contrasts": [
+    "H minus L1",
+    "W minus L1",
+    "J minus L1",
+    "W minus E3"
+  ],
+  "primary": "3-class macro-F1",
+  "qualitative_seed": 947,
+  "qualitative_selection": "4 disagreement categories x domains, distinct tasks, exclude previously reviewed records",
+  "sensitivity_per_domain": 40,
+  "sensitivity_seed": 947,
+  "targets": [
+    "bfcl",
+    "gaia_dev",
+    "hotpotqa",
+    "tau2"
+  ],
+  "transfer_models": "frozen shortlist plus L1,E3",
+  "transfer_tuning": "source-only"
+}

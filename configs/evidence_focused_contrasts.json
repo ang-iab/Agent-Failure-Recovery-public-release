@@ -1,0 +1,34 @@
+{
+  "contrasts": [
+    [
+      "W0_lr0.0003",
+      "Wc_lr0.0003"
+    ],
+    [
+      "Wc_lr0.0003",
+      "Wh_lr0.0003"
+    ],
+    [
+      "Wh_lr0.0003",
+      "Wg_lr0.001"
+    ],
+    [
+      "L0_C1",
+      "H0_C1_w0.5"
+    ],
+    [
+      "L1_C1",
+      "H1_C1_w0.5_v2"
+    ],
+    [
+      "J_frozen_h0",
+      "J_adapt_h0_lr3e-05"
+    ],
+    [
+      "J_frozen_h1",
+      "J_adapt_h1_lr3e-05"
+    ]
+  ],
+  "interpretation": "Conditional paired group intervals; selected hyperparameters and sometimes unequal seed counts, not confirmatory or isolated causal gate effects.",
+  "timing": "registered after shortlist freeze, before any outer/target results; expands uncertainty reporting for the originally specified matched comparisons, without model selection changes"
+}

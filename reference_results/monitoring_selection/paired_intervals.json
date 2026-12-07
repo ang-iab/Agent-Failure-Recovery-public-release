@@ -1,0 +1,374 @@
+[
+  {
+    "contrast": "M minus F",
+    "family": "L1",
+    "groups": 129,
+    "joint_bootstrap_fraction_detection_and_far_increase": 0.0005,
+    "metrics": {
+      "clean_far": {
+        "ci95": [
+          0.003772528865108419,
+          0.09543672720448715
+        ],
+        "difference": 0.04477611940298508
+      },
+      "episode_detection": {
+        "ci95": [
+          -0.050545460856832695,
+          -0.0031636902993205304
+        ],
+        "difference": -0.026642984014209614
+      },
+      "exit_far": {
+        "ci95": [
+          -0.014494512452511609,
+          0.0
+        ],
+        "difference": -0.004032258064516129
+      },
+      "macro_f1": {
+        "ci95": [
+          -0.026302450866965588,
+          0.009770572667431691
+        ],
+        "difference": -0.0048299603246150236
+      },
+      "nonincorrect_burden": {
+        "ci95": [
+          -0.0016188082142337683,
+          0.005242498321353142
+        ],
+        "difference": 0.0014698677119059297
+      },
+      "onset": {
+        "ci95": [
+          -0.047619047619047616,
+          -0.005937146906180003
+        ],
+        "difference": -0.024866785079928927
+      },
+      "timely": {
+        "ci95": [
+          -0.0535341465279902,
+          -0.011072916047621898
+        ],
+        "difference": -0.03197158081705151
+      }
+    },
+    "note": "Same whole-component draws across selectors and seeds; average metric differences, never probabilities; conditional on fitted models and reused data.",
+    "replicates": 2000,
+    "seed": 947,
+    "seeds": 1,
+    "target": 0.1
+  },
+  {
+    "contrast": "M minus F",
+    "family": "L1",
+    "groups": 129,
+    "joint_bootstrap_fraction_detection_and_far_increase": 0.0055,
+    "metrics": {
+      "clean_far": {
+        "ci95": [
+          -0.06738960256924928,
+          0.029640768588136936
+        ],
+        "difference": -0.018656716417910446
+      },
+      "episode_detection": {
+        "ci95": [
+          -0.04021098667837798,
+          0.0020973300612838535
+        ],
+        "difference": -0.019538188277087032
+      },
+      "exit_far": {
+        "ci95": [
+          -0.014815731573157314,
+          0.0
+        ],
+        "difference": -0.0040322580645161255
+      },
+      "macro_f1": {
+        "ci95": [
+          -0.026302450866965588,
+          0.009770572667431691
+        ],
+        "difference": -0.0048299603246150236
+      },
+      "nonincorrect_burden": {
+        "ci95": [
+          -0.007940747592464827,
+          -0.00036563891450379756
+        ],
+        "difference": -0.003919647231749139
+      },
+      "onset": {
+        "ci95": [
+          -0.031070772158194065,
+          0.005759271153153608
+        ],
+        "difference": -0.012433392539964505
+      },
+      "timely": {
+        "ci95": [
+          -0.037476651383936126,
+          0.0
+        ],
+        "difference": -0.019538188277087032
+      }
+    },
+    "note": "Same whole-component draws across selectors and seeds; average metric differences, never probabilities; conditional on fitted models and reused data.",
+    "replicates": 2000,
+    "seed": 947,
+    "seeds": 1,
+    "target": 0.2
+  },
+  {
+    "contrast": "M minus F",
+    "family": "GRU",
+    "groups": 129,
+    "joint_bootstrap_fraction_detection_and_far_increase": 0.308,
+    "metrics": {
+      "clean_far": {
+        "ci95": [
+          -0.01661044477761119,
+          0.04848541383989146
+        ],
+        "difference": 0.01492537313432836
+      },
+      "episode_detection": {
+        "ci95": [
+          -0.03345242544653394,
+          0.022317023668269525
+        ],
+        "difference": -0.0076968620485494315
+      },
+      "exit_far": {
+        "ci95": [
+          -0.015931812318228725,
+          0.006640106241699866
+        ],
+        "difference": -0.00403225806451613
+      },
+      "macro_f1": {
+        "ci95": [
+          -0.0284351888608165,
+          -0.0028834206378984804
+        ],
+        "difference": -0.0163600156588512
+      },
+      "nonincorrect_burden": {
+        "ci95": [
+          -0.0024319549357383068,
+          0.013427908001075304
+        ],
+        "difference": 0.004981218357014536
+      },
+      "onset": {
+        "ci95": [
+          -0.03505007153075821,
+          0.01107026312646971
+        ],
+        "difference": -0.011841326228537591
+      },
+      "timely": {
+        "ci95": [
+          -0.02864112680836621,
+          0.02335549595858009
+        ],
+        "difference": -0.004144464179988168
+      }
+    },
+    "note": "Same whole-component draws across selectors and seeds; average metric differences, never probabilities; conditional on fitted models and reused data.",
+    "replicates": 2000,
+    "seed": 947,
+    "seeds": 3,
+    "target": 0.1
+  },
+  {
+    "contrast": "M minus F",
+    "family": "GRU",
+    "groups": 129,
+    "joint_bootstrap_fraction_detection_and_far_increase": 0.037,
+    "metrics": {
+      "clean_far": {
+        "ci95": [
+          -0.0561941251596424,
+          0.022560663021189323
+        ],
+        "difference": -0.01616915422885572
+      },
+      "episode_detection": {
+        "ci95": [
+          -0.05102309344790548,
+          0.0006896826542519203
+        ],
+        "difference": -0.026642984014209576
+      },
+      "exit_far": {
+        "ci95": [
+          -0.032307321166352,
+          -0.003557934311196475
+        ],
+        "difference": -0.01612903225806452
+      },
+      "macro_f1": {
+        "ci95": [
+          -0.0284351888608165,
+          -0.0028834206378984804
+        ],
+        "difference": -0.0163600156588512
+      },
+      "nonincorrect_burden": {
+        "ci95": [
+          -0.007132451759373826,
+          0.008784664911800967
+        ],
+        "difference": 0.00032663726931242654
+      },
+      "onset": {
+        "ci95": [
+          -0.03303343569398615,
+          0.010214752138936339
+        ],
+        "difference": -0.012433392539964486
+      },
+      "timely": {
+        "ci95": [
+          -0.0440189153012672,
+          0.010232310031743684
+        ],
+        "difference": -0.018946121965660163
+      }
+    },
+    "note": "Same whole-component draws across selectors and seeds; average metric differences, never probabilities; conditional on fitted models and reused data.",
+    "replicates": 2000,
+    "seed": 947,
+    "seeds": 3,
+    "target": 0.2
+  },
+  {
+    "contrast": "M minus F",
+    "family": "Wh",
+    "groups": 129,
+    "joint_bootstrap_fraction_detection_and_far_increase": 0.5715,
+    "metrics": {
+      "clean_far": {
+        "ci95": [
+          -0.023260356104651166,
+          0.027375968589110126
+        ],
+        "difference": 0.002487562189054724
+      },
+      "episode_detection": {
+        "ci95": [
+          0.03677622270375098,
+          0.0945285970938956
+        ],
+        "difference": 0.06453522794552989
+      },
+      "exit_far": {
+        "ci95": [
+          0.0015797788309636698,
+          0.03940886699507389
+        ],
+        "difference": 0.01747311827956989
+      },
+      "macro_f1": {
+        "ci95": [
+          -0.023395662499710854,
+          0.00445724981930746
+        ],
+        "difference": -0.01010406829785391
+      },
+      "nonincorrect_burden": {
+        "ci95": [
+          0.001999754790420899,
+          0.013116221010688456
+        ],
+        "difference": 0.007104360607545319
+      },
+      "onset": {
+        "ci95": [
+          0.022407018362900707,
+          0.07260012716520363
+        ],
+        "difference": 0.04558910597986974
+      },
+      "timely": {
+        "ci95": [
+          0.0314442901055935,
+          0.09061559643445181
+        ],
+        "difference": 0.05979869745411485
+      }
+    },
+    "note": "Same whole-component draws across selectors and seeds; average metric differences, never probabilities; conditional on fitted models and reused data.",
+    "replicates": 2000,
+    "seed": 947,
+    "seeds": 3,
+    "target": 0.1
+  },
+  {
+    "contrast": "M minus F",
+    "family": "Wh",
+    "groups": 129,
+    "joint_bootstrap_fraction_detection_and_far_increase": 0.1205,
+    "metrics": {
+      "clean_far": {
+        "ci95": [
+          -0.07588247401461357,
+          0.020074809717443392
+        ],
+        "difference": -0.028606965174129362
+      },
+      "episode_detection": {
+        "ci95": [
+          0.007488555971702039,
+          0.09807064907681787
+        ],
+        "difference": 0.05506216696269981
+      },
+      "exit_far": {
+        "ci95": [
+          0.012711528114070485,
+          0.04762321012321011
+        ],
+        "difference": 0.029569892473118278
+      },
+      "macro_f1": {
+        "ci95": [
+          -0.023395662499710854,
+          0.00445724981930746
+        ],
+        "difference": -0.01010406829785391
+      },
+      "nonincorrect_burden": {
+        "ci95": [
+          0.0011510782234713266,
+          0.016766335723557572
+        ],
+        "difference": 0.009717458762044752
+      },
+      "onset": {
+        "ci95": [
+          0.008395375144691148,
+          0.06905219780219776
+        ],
+        "difference": 0.04026050917702783
+      },
+      "timely": {
+        "ci95": [
+          0.008825028169192405,
+          0.08090837950850122
+        ],
+        "difference": 0.04558910597986974
+      }
+    },
+    "note": "Same whole-component draws across selectors and seeds; average metric differences, never probabilities; conditional on fitted models and reused data.",
+    "replicates": 2000,
+    "seed": 947,
+    "seeds": 3,
+    "target": 0.2
+  }
+]

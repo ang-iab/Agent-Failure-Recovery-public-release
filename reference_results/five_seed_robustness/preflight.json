@@ -1,0 +1,37 @@
+{
+  "cache_hashes": {
+    "artifacts/evidence_selection/memory/4ec3853aab406028ad39dd7e4cf08f540977fe1b91b9ec7fd3af7bd236f850f7/candidates.npz": "feae7f2e3805a527d16ee95d4173f948ffdff4330dc8c04bafc042029b6a605a",
+    "artifacts/evidence_selection/memory/4ec3853aab406028ad39dd7e4cf08f540977fe1b91b9ec7fd3af7bd236f850f7/complete.json": "f56bdfba5b83f5682c739b99cf113bcb6028eed932f2a63f8ae440b739131294",
+    "artifacts/evidence_selection/memory/4ec3853aab406028ad39dd7e4cf08f540977fe1b91b9ec7fd3af7bd236f850f7/vectors.npy": "db04e60c6f6b1955b20d6fdc0b84f55e140c20bd437a3ed61ce8116503523870",
+    "artifacts/final_consistency/features/7190d39c440d9a5aa44b1b8090dbeda087cc272e084843c18acdf92431b3806a/availability.csv": "c349d94f55028b24a1da6f317061b1b509f93615e623b433ec24b9a8c57a883f",
+    "artifacts/final_consistency/features/7190d39c440d9a5aa44b1b8090dbeda087cc272e084843c18acdf92431b3806a/features.npz": "0de53a91556aa9bc76ef0a70933798e1e858b0a79b8b06f3f3b9098613e2d0c1",
+    "artifacts/final_consistency/features/7190d39c440d9a5aa44b1b8090dbeda087cc272e084843c18acdf92431b3806a/provenance.jsonl": "68b99c7840bfc779580f89da1583a5f4412685cc9fc7000bcb8e73f7e05f67cf",
+    "artifacts/representations/405767af62c5b1de294a6463fc59a4bf0a2dc9599376340130e2653784d7443f/dev.npz": "a80888e0904cf4da98fd10157ac9597ea27d06301defad6b2d2d64492ef6b3b7",
+    "artifacts/representations/405767af62c5b1de294a6463fc59a4bf0a2dc9599376340130e2653784d7443f/train.npz": "a3624edb5877ee26f53057ec3ca4186918e84cae7a3d3092bd562835ab500f30",
+    "data/processed/dev.jsonl": "6686555a2f8b7643d81d45aae0ccf060136eb8ffac18ddf70be466a7c00a4996",
+    "data/processed/train.jsonl": "2ce25a9376fcdbd5b3a3e82f40fce1b2e0e8f96162aa72fb0554ca15f65639f1"
+  },
+  "cache_rebuild_required": false,
+  "complete_component_partitions_verified": true,
+  "resources": {
+    "cpu_affinity": 144,
+    "cpu_count": 144,
+    "disk_free_bytes": 351789002752,
+    "estimate_caveat": "Historical fitting/S/serialization costs; startup, cache reads, calibration, E and analysis are additional; no guaranteed runtime.",
+    "estimated_checkpoint_bytes": 1037609440,
+    "estimated_training_process_seconds": 560.3718557584798,
+    "ideal_three_worker_training_wall_seconds": 186.79061858615992,
+    "load_average": [
+      18.24755859375,
+      13.20361328125,
+      13.04345703125
+    ],
+    "matching_original_banks": 72,
+    "mean_original_bank_process_seconds": 11.674413661634995,
+    "memory": {
+      "MemAvailable": "1757803244 kB",
+      "MemTotal": "1981296812 kB"
+    },
+    "python": "3.10.20"
+  }
+}

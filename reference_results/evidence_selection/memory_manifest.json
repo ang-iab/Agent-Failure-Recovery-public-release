@@ -1,0 +1,40 @@
+{
+  "all_source_chunks_retained_in_registry": true,
+  "artifact": "artifacts/evidence_selection/memory/4ec3853aab406028ad39dd7e4cf08f540977fe1b91b9ec7fd3af7bd236f850f7",
+  "artifact_hashes": {
+    "candidate_provenance.jsonl": "30fbcfdb0bb47bb60369af49426fdba9082218a3e68a8ffe10a7b30fc97227a1",
+    "candidates.npz": "feae7f2e3805a527d16ee95d4173f948ffdff4330dc8c04bafc042029b6a605a",
+    "chunk_cache.sqlite3": "66cc164de336c70b800aa15e56461ffc05038120fd12bf84a70e88c6a1c82f18",
+    "complete.json": "f56bdfba5b83f5682c739b99cf113bcb6028eed932f2a63f8ae440b739131294",
+    "message_chunks.json": "506048e287b7b063daaaee569d562f68cb1f04e2bc86407cbc0d11c8af87a7b8",
+    "tokens.npz": "9efcf4e35ca06bb89cbf9dc1e448cbba2fb9b062236b9f21a418f1dcd471c8ea",
+    "vectors.npy": "db04e60c6f6b1955b20d6fdc0b84f55e140c20bd437a3ed61ce8116503523870"
+  },
+  "configuration": {
+    "chunk_content": 382,
+    "dtype": "float32",
+    "encoder_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "max_length": 384,
+    "pooling": "masked token mean including specials then L2",
+    "scope": "allowlisted individual visible messages",
+    "version": 1
+  },
+  "construction_seconds": null,
+  "construction_timing_note": "Original total timer was shadowed by a slot offset; invalid duration removed. Encoder-only timer (103.224 seconds) is valid. Timer implementation corrected for reproductions.",
+  "current_chunk_omitted_examples": 1662,
+  "current_slots": 24,
+  "encoder_seconds": 103.22427536826581,
+  "history_chunk_omitted_examples": 4273,
+  "history_slots": 7,
+  "max_source_chunks": 4804,
+  "n_examples": 7186,
+  "newly_encoded_chunks": 17349,
+  "null_slot": 1,
+  "observation_omitted_examples": 6,
+  "original_test_used": false,
+  "peak_gpu_allocated_bytes": 1430440960,
+  "presence": "candidate id -1 masked; zero embedding; role presence recorded in model input",
+  "retrieval": "within visible trajectory only; frozen cosine + .7 query word-overlap + .015/(1+age), no fitted retrieval",
+  "unique_chunks": 17349,
+  "unique_message_texts": 8287
+}

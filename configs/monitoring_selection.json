@@ -1,0 +1,21 @@
+{
+  "stage": "monitoring_selection_v1",
+  "families": ["L1", "GRU", "Wh"],
+  "seeds": [467, 468, 469],
+  "L1_C": [0.1, 1.0],
+  "GRU_learning_rates": [0.0003],
+  "Wh_learning_rates": [0.0003, 0.001],
+  "GRU_epochs": 30,
+  "Wh_epochs": 20,
+  "checkpoint_every_epochs": 1,
+  "early_stopping": false,
+  "selection_target": 0.1,
+  "calibration_targets": [0.1, 0.2],
+  "timely_horizon_additional_steps": 1,
+  "bootstrap_replicates": 2000,
+  "calibration_bootstrap_replicates": 500,
+  "bootstrap_seed": 947,
+  "review_seed": 2047,
+  "original_test_authorized": false,
+  "extractor_v2_classifier_use_authorized": false
+}

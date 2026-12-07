@@ -1,0 +1,27 @@
+{
+  "unit_tests": {
+    "passed": 109,
+    "skipped": 1,
+    "seconds": 7.06
+  },
+  "report_checks": 83,
+  "fixture": {
+    "steps": 6,
+    "partition": "original development, screen selection (never fitting)",
+    "max_absolute_probability_difference": 2.980232238769531e-07,
+    "argmax_exact": true,
+    "tolerance_atol": 1e-07,
+    "tolerance_rtol": 1e-06,
+    "metrics_recomputed": false,
+    "new_training": false,
+    "test_access": false
+  },
+  "paper": {
+    "content_pages": 6,
+    "references": 1,
+    "independent_flat_text_matches": true,
+    "all_pages_visually_inspected": true
+  },
+  "scientific_computation": "No new fitting, metrics, selection, calibration, bootstrap or test access; only six permitted checkpoint-fixture predictions",
+  "publication": false
+}

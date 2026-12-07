@@ -1,0 +1,126 @@
+{
+  "audit_counts_scope": "original screen fitting/development groups only; no outer evaluation scores or test rows",
+  "cache_key": "7190d39c440d9a5aa44b1b8090dbeda087cc272e084843c18acdf92431b3806a",
+  "files": {
+    "availability.csv": "c349d94f55028b24a1da6f317061b1b509f93615e623b433ec24b9a8c57a883f",
+    "features.npz": "0de53a91556aa9bc76ef0a70933798e1e858b0a79b8b06f3f3b9098613e2d0c1",
+    "provenance.jsonl": "68b99c7840bfc779580f89da1583a5f4412685cc9fc7000bcb8e73f7e05f67cf"
+  },
+  "group_split_preserved": true,
+  "labels_used_to_construct_features": false,
+  "new_encoder_calls": 0,
+  "root": "artifacts/final_consistency/features/7190d39c440d9a5aa44b1b8090dbeda087cc272e084843c18acdf92431b3806a",
+  "seconds": 1.3639040159760043,
+  "signature": {
+    "control_schema_names": [
+      "available_calls",
+      "total_calls",
+      "explicit_required_keys",
+      "supplied_keys",
+      "current_result_count",
+      "current_structured_error",
+      "current_structured_success",
+      "current_arguments_parsed"
+    ],
+    "embedding_scope": "whole action/result component only when each paired block has exactly one call and all real results are associated; no new encoding",
+    "encoder": {
+      "batch_size": 32,
+      "chunk_cap": null,
+      "chunk_overlap": 0,
+      "component_version": 1,
+      "dimension": 768,
+      "dtype": "float32",
+      "empty": "zero vector plus presence=0",
+      "max_length": 384,
+      "path": "artifacts/encoder/all-mpnet-base-v2",
+      "pooling": "normalized mean tokens including specials; token-count-weighted mean chunks; L2 normalize",
+      "repo": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "extractor_sha256": "7c1e5f6a773fb32d0b36f3b445d136bb0342196d5ffbfe5f027ff6e12aedcfbe",
+    "input_contract": "existing allowlisted instruction indices, action and immediate real tool indices; no top-level fields; post-action",
+    "revision_metadata_names": [
+      "paired",
+      "age",
+      "previous_result_present",
+      "current_result_present",
+      "previous_error",
+      "previous_success",
+      "current_error",
+      "current_success",
+      "previous_arguments_parsed",
+      "current_arguments_parsed",
+      "arguments_changed",
+      "key_count_change"
+    ],
+    "rules": {
+      "history_steps": 3,
+      "malformed_retry": "adjacent single-call read attempt; structured prior error; identical normalized argument token sequence",
+      "max_action_chars": 262144,
+      "max_calls": 32,
+      "max_schema_chars": 262144,
+      "no_prior_labels": true,
+      "no_schema_from_assistant_or_tool_text": true,
+      "operation_event_keys": [
+        "transaction_id",
+        "event_id",
+        "operation_id",
+        "request_id",
+        "refund_id"
+      ],
+      "read_prefixes": [
+        "get",
+        "list",
+        "read",
+        "find",
+        "search",
+        "query",
+        "check",
+        "fetch",
+        "lookup",
+        "inspect",
+        "describe",
+        "resolve",
+        "browse",
+        "open",
+        "show"
+      ],
+      "revision_subset": "single-call current/prior blocks only; same visible user segment; associated results",
+      "schema_roles": [
+        "system",
+        "user"
+      ],
+      "schema_subset": "explicit object/dict required string keys; no conditional/reference semantics",
+      "target_keys": [
+        "id",
+        "url",
+        "uri",
+        "path",
+        "filename",
+        "file_path",
+        "directory",
+        "folder",
+        "origin",
+        "destination",
+        "travel_from",
+        "travel_to",
+        "date",
+        "travel_date",
+        "location"
+      ],
+      "version": "visible_required_attempt_comparison_v1"
+    },
+    "safe_parser_sha256": "ee2a863f77f2fe0f409b1f768fa9178dc2717e6e6e40206b738e76cff5b82d0c",
+    "schema_names": [
+      "available_calls",
+      "violation_calls",
+      "missing_required_keys",
+      "satisfied_calls",
+      "unavailable_calls",
+      "explicit_required_keys",
+      "supplied_keys",
+      "total_calls"
+    ]
+  },
+  "steps": 7186
+}

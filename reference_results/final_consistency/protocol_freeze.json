@@ -1,0 +1,112 @@
+{
+  "applicability": {
+    "human_validation": "pending; provisional source-backed fitting",
+    "revision": true,
+    "schema": true
+  },
+  "configuration": {
+    "applicability_min_fit_components": 5,
+    "applicability_min_fit_steps": 50,
+    "backbone_hidden": 64,
+    "batch_size": 64,
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 947,
+    "calibration_targets": [
+      0.1,
+      0.2
+    ],
+    "checkpoint_every_epochs": 1,
+    "comparison_hidden": 64,
+    "development_fitting_plan": "screen; same F/S as prior evidence stage, C reserved",
+    "development_review_method": "predeclared primary new method; S selects its learning rate/epoch, not E",
+    "development_seeds": [
+      467
+    ],
+    "device": "cpu",
+    "dropout_backbone": 0.2,
+    "early_stopping": false,
+    "encoder_training": false,
+    "epochs": 20,
+    "gradient_clip": 1.0,
+    "learning_rates": [
+      0.0003,
+      0.001
+    ],
+    "loss": "ordinary balanced three-class CE / sum of valid class weights",
+    "max_isolated_reproduction_banks": 1,
+    "max_new_banks_total": 121,
+    "max_new_development_banks": 12,
+    "max_new_outer_banks": 108,
+    "max_parallel_cpu_processes": 3,
+    "monitoring_selector_search": false,
+    "new_bank_families": [
+      "Wh",
+      "Wh_schema",
+      "Wh_revision",
+      "Wh_both",
+      "Wh_counts",
+      "Wh_capacity"
+    ],
+    "no_new_transfers": true,
+    "optimizer": "AdamW",
+    "original_test_authorized": false,
+    "outer_plans": [
+      "outer1",
+      "outer2",
+      "outer3"
+    ],
+    "primary_contrast_if_both": "Wh_both minus Wh",
+    "primary_contrast_if_revision_unavailable": "Wh_schema minus Wh",
+    "primary_contrast_if_schema_unavailable": "Wh_revision minus Wh",
+    "representative_seed": 467,
+    "reused_reference_families": [
+      "L1",
+      "GRU"
+    ],
+    "review_seed": 2467,
+    "secondary_contrasts": [
+      "Wh_schema minus Wh",
+      "Wh_revision minus Wh",
+      "Wh_both minus Wh_counts",
+      "Wh_both minus Wh_capacity"
+    ],
+    "seeds": [
+      467,
+      468,
+      469
+    ],
+    "selector": "S macro-F1; exact ties smaller learning rate, earlier epoch, candidate ID",
+    "stage": "final_consistency_v1",
+    "torch_threads_per_process": 2,
+    "training_only_overfit_checks": 1,
+    "weight_decay": 0.0001
+  },
+  "data_hashes": {
+    "dev": "6686555a2f8b7643d81d45aae0ccf060136eb8ffac18ddf70be466a7c00a4996",
+    "train": "2ce25a9376fcdbd5b3a3e82f40fce1b2e0e8f96162aa72fb0554ca15f65639f1"
+  },
+  "feature_manifest_sha256": "99a876e67256e944301743373537e71811736f3966eba8b81aa87f2bda6cce13",
+  "partition_sha256": "026f95b507f3503179d6bf841175803c62bd8fe207fe51ba3a4a0f19324f1983",
+  "primary_contrast": [
+    "Wh_both",
+    "Wh"
+  ],
+  "reuse_manifest_sha256": "dec8b8f563e7d2442d59ffb1c235e7541143bae647e57fc2e12b9b56c5503b6a",
+  "selection_C_E_metrics_accessed": false,
+  "source_hashes": {
+    "configs/final_consistency/protocol.json": "6a413dd5546e66a6d7881ac464d030c40280a1e76cd9064de4a947d8e1dff656",
+    "docs/final_consistency_protocol.md": "f9ec7ffc638cad19f144ce3bce4f0059910b8b933b5b5da3ffc85e7e35a08bfb",
+    "src/agent_error/episodes/metrics.py": "f46284a14df311d11a01d4ebd52d1075373b46200960dd48e033a40dba315fc8",
+    "src/agent_error/episodes/relations.py": "ee2a863f77f2fe0f409b1f768fa9178dc2717e6e6e40206b738e76cff5b82d0c",
+    "src/agent_error/evidence/models.py": "bf3d57c6fbb863bb7e4f20debac7d81c51cec5f9db92820a1ccde8cd030d633c",
+    "src/agent_error/evidence/training.py": "05ec8952a7fe1b07bde7249c1ecff5426f2c5e00ed0890c6e4f0ed116f0e17ff",
+    "src/agent_error/final_consistency/__init__.py": "6506bb29c0ab13fc85ca6650d9d4932f9e986184747237dc5fc23ac8331f182a",
+    "src/agent_error/final_consistency/banks.py": "52014e93ff590f0a5970ac677b5f7769e85633f833a6276069257cdc2a24f992",
+    "src/agent_error/final_consistency/common.py": "b1a1c6c42866f388b7de4cd0431cad1201c922bff7d84fe5610265f0557a0b66",
+    "src/agent_error/final_consistency/extraction.py": "7c1e5f6a773fb32d0b36f3b445d136bb0342196d5ffbfe5f027ff6e12aedcfbe",
+    "src/agent_error/final_consistency/features.py": "5d5bace0598d7a33121172e0109a46f6e477f7e711b574901a11dbe61f8379a8",
+    "src/agent_error/final_consistency/models.py": "309455a02d108e47ca5415428a1b11b8602314b3e56c508592af8c88f721d3d0",
+    "src/agent_error/final_consistency/prepare.py": "d2bb16e40b5e4aa11815910753185d598d5d38c9efda12524dfbbe14864ce558",
+    "src/agent_error/monitoring/selection.py": "6d43e58e891b50c67e58ac01c5f1bd896b1d8303c287bedc614e4f4ed06f5987"
+  }
+}

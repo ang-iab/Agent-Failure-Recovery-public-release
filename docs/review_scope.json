@@ -1,0 +1,12 @@
+{
+  "process": "limited AI-assisted unblinded diagnostic review; labels and predictions discussed",
+  "final_model_completed": 18,
+  "extraction_completed": 8,
+  "extraction_pending_blank_unreviewed": 12,
+  "reviewed_final_model_schema_available_cases": [
+    2
+  ],
+  "reviewed_final_model_revision_available_cases": [],
+  "population_accuracy_estimate": false,
+  "judgments_distributed": false
+}

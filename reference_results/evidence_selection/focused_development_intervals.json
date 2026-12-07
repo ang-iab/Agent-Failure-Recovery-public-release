@@ -1,0 +1,100 @@
+{
+  "H0_C1_w0.5_minus_L0_C1": {
+    "ci95_percentile": [
+      -0.031919326551015245,
+      0.010950445061343949
+    ],
+    "difference": -0.01265481217768516,
+    "estimand": "mean of seed-specific macro-F1 differences (right minus left)",
+    "n_groups": 30,
+    "note": "Conditional on fixed trained seeds; not a seed ensemble or correction for selection.",
+    "replicates": 2000,
+    "resampling_unit": "complete leakage_group_id",
+    "seed": 467,
+    "training_seeds_per_method": 1
+  },
+  "H1_C1_w0.5_v2_minus_L1_C1": {
+    "ci95_percentile": [
+      -0.026257971668010506,
+      0.01182260954692462
+    ],
+    "difference": -0.0075514757283023926,
+    "estimand": "mean of seed-specific macro-F1 differences (right minus left)",
+    "n_groups": 30,
+    "note": "Conditional on fixed trained seeds; not a seed ensemble or correction for selection.",
+    "replicates": 2000,
+    "resampling_unit": "complete leakage_group_id",
+    "seed": 467,
+    "training_seeds_per_method": 1
+  },
+  "J_adapt_h0_lr3e-05_minus_J_frozen_h0": {
+    "ci95_percentile": [
+      -0.01069637718011551,
+      0.0806899801147207
+    ],
+    "difference": 0.02124522329014661,
+    "estimand": "mean of seed-specific macro-F1 differences (right minus left)",
+    "n_groups": 30,
+    "note": "Conditional on fixed trained seeds; not a seed ensemble or correction for selection.",
+    "replicates": 2000,
+    "resampling_unit": "complete leakage_group_id",
+    "seed": 467,
+    "training_seeds_per_method": 1
+  },
+  "J_adapt_h1_lr3e-05_minus_J_frozen_h1": {
+    "ci95_percentile": [
+      -0.030761439344007498,
+      0.09822736015883043
+    ],
+    "difference": 0.01505274672228953,
+    "estimand": "mean of seed-specific macro-F1 differences (right minus left)",
+    "n_groups": 30,
+    "note": "Conditional on fixed trained seeds; not a seed ensemble or correction for selection.",
+    "replicates": 2000,
+    "resampling_unit": "complete leakage_group_id",
+    "seed": 467,
+    "training_seeds_per_method": 3
+  },
+  "Wc_lr0.0003_minus_W0_lr0.0003": {
+    "ci95_percentile": [
+      -0.0264570886400107,
+      0.030974950043464757
+    ],
+    "difference": -0.002819178771004608,
+    "estimand": "mean of seed-specific macro-F1 differences (right minus left)",
+    "n_groups": 30,
+    "note": "Conditional on fixed trained seeds; not a seed ensemble or correction for selection.",
+    "replicates": 2000,
+    "resampling_unit": "complete leakage_group_id",
+    "seed": 467,
+    "training_seeds_per_method": 3
+  },
+  "Wg_lr0.001_minus_Wh_lr0.0003": {
+    "ci95_percentile": [
+      -0.021305129810906882,
+      0.03242244829804589
+    ],
+    "difference": 0.009708564880557638,
+    "estimand": "mean of seed-specific macro-F1 differences (right minus left)",
+    "n_groups": 30,
+    "note": "Conditional on fixed trained seeds; not a seed ensemble or correction for selection.",
+    "replicates": 2000,
+    "resampling_unit": "complete leakage_group_id",
+    "seed": 467,
+    "training_seeds_per_method": 3
+  },
+  "Wh_lr0.0003_minus_Wc_lr0.0003": {
+    "ci95_percentile": [
+      0.04086423028963732,
+      0.14325063616640768
+    ],
+    "difference": 0.08957141360379928,
+    "estimand": "mean of seed-specific macro-F1 differences (right minus left)",
+    "n_groups": 30,
+    "note": "Conditional on fixed trained seeds; not a seed ensemble or correction for selection.",
+    "replicates": 2000,
+    "resampling_unit": "complete leakage_group_id",
+    "seed": 467,
+    "training_seeds_per_method": 3
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "analysis_wall_seconds": 40.0835915870266,
+  "calibration_prediction_seconds": 4.227818708110135,
+  "encoder_seconds": 0,
+  "maximum_bank_process_rss_kib": 1155912,
+  "mean_bank_process_seconds": 14.608797516249373,
+  "new_banks": 48,
+  "new_saved_epochs": 960,
+  "note": "Cached encoding; process times and parallel wall times are distinct. Includes S inference/checkpoint serialization, not historical encoder/cache construction.",
+  "outer_prediction_seconds": 8.310721806017682,
+  "phase_timing_records": [
+    {
+      "error": "AssertionError()",
+      "name": "five_seed_phase",
+      "phase": "preflight",
+      "seconds": 6.989973382966127,
+      "status": "failed",
+      "utc": "2026-12-07T00:46:58.852276+00:00"
+    },
+    {
+      "name": "five_seed_phase",
+      "phase": "preflight",
+      "seconds": 11.157028738001827,
+      "status": "complete",
+      "utc": "2026-12-07T00:50:37.706085+00:00"
+    },
+    {
+      "name": "five_seed_phase",
+      "phase": "train",
+      "seconds": 365.30818999698386,
+      "status": "complete",
+      "utc": "2026-12-07T00:57:02.861722+00:00"
+    },
+    {
+      "name": "five_seed_phase",
+      "phase": "select",
+      "seconds": 2.3015907270018943,
+      "status": "complete",
+      "utc": "2026-12-07T00:57:10.450984+00:00"
+    },
+    {
+      "name": "five_seed_phase",
+      "phase": "calibrate",
+      "seconds": 12.126321893010754,
+      "status": "complete",
+      "utc": "2026-12-07T00:57:29.328149+00:00"
+    },
+    {
+      "name": "five_seed_phase",
+      "phase": "evaluate",
+      "seconds": 20.748243562993594,
+      "status": "complete",
+      "utc": "2026-12-07T00:57:54.361741+00:00"
+    }
+  ],
+  "training_and_selection_process_seconds": 701.2222807799699,
+  "training_orchestration_wall_seconds": 364.86158110998804
+}

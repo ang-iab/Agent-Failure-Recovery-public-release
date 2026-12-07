@@ -1,0 +1,65 @@
+{
+  "configuration": {
+    "GRU_epochs": 30,
+    "GRU_learning_rates": [
+      0.0003
+    ],
+    "L1_C": [
+      0.1,
+      1.0
+    ],
+    "Wh_epochs": 20,
+    "Wh_learning_rates": [
+      0.0003,
+      0.001
+    ],
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 947,
+    "calibration_bootstrap_replicates": 500,
+    "calibration_targets": [
+      0.1,
+      0.2
+    ],
+    "checkpoint_every_epochs": 1,
+    "early_stopping": false,
+    "extractor_v2_classifier_use_authorized": false,
+    "families": [
+      "L1",
+      "GRU",
+      "Wh"
+    ],
+    "original_test_authorized": false,
+    "review_seed": 2047,
+    "seeds": [
+      467,
+      468,
+      469
+    ],
+    "selection_target": 0.1,
+    "stage": "monitoring_selection_v1",
+    "timely_horizon_additional_steps": 1
+  },
+  "data_hashes": {
+    "dev": "6686555a2f8b7643d81d45aae0ccf060136eb8ffac18ddf70be466a7c00a4996",
+    "train": "2ce25a9376fcdbd5b3a3e82f40fce1b2e0e8f96162aa72fb0554ca15f65639f1"
+  },
+  "early_stopping": false,
+  "initialization": "each neural rate/fold/seed freshly reset",
+  "partition_sha256": "026f95b507f3503179d6bf841175803c62bd8fe207fe51ba3a4a0f19324f1983",
+  "previous_best_only_reuse": false,
+  "source_hashes": {
+    "configs/monitoring_selection.json": "7c53c2e03a73d9f75b991a87940b0134d4586d12b45b93a6d18e8ed6fc36c838",
+    "docs/monitoring_selection_protocol.md": "22a795ba9dfe34976a9441ce88fed25623488d6732cdb6535379d4331944c801",
+    "src/agent_error/episodes/metrics.py": "f46284a14df311d11a01d4ebd52d1075373b46200960dd48e033a40dba315fc8",
+    "src/agent_error/evidence/alarms.py": "f90b6f40ae3ac52c769ec9e0e1c0c194c4789b20a6055b8f7c288e9c10fe1236",
+    "src/agent_error/evidence/models.py": "bf3d57c6fbb863bb7e4f20debac7d81c51cec5f9db92820a1ccde8cd030d633c",
+    "src/agent_error/evidence/training.py": "05ec8952a7fe1b07bde7249c1ecff5426f2c5e00ed0890c6e4f0ed116f0e17ff",
+    "src/agent_error/history_linear.py": "7411004df4be7b9b615d308acf5b4f846c6d32d5fdf2323fe61e37d7ab8495bf",
+    "src/agent_error/history_neural.py": "fa5adeb0dcdd8e158a6eea2a227e93292923623b116945e9abb0c934a650b362",
+    "src/agent_error/monitoring/__init__.py": "4bc267d08afc606cb89f8ebf87b9d60efb936f4e9cb125c7e3b85016341abf2c",
+    "src/agent_error/monitoring/banks.py": "ab9b8112a1d5aa3caeb8cdbdd02eae384c1e3d766ca35f96a2dd1110a80f7a04",
+    "src/agent_error/monitoring/calibration.py": "48411e7eae6665a26ed280f8fc79f1262bfce22092ea3c120c39b38568683fcc",
+    "src/agent_error/monitoring/common.py": "ba3e2e58c828f437c34cc4ad95de1ff5567693ee5a8eb15d7e0bbef0a20abe95",
+    "src/agent_error/monitoring/selection.py": "6d43e58e891b50c67e58ac01c5f1bd896b1d8303c287bedc614e4f4ed06f5987"
+  }
+}

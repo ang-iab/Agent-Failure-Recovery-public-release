@@ -1,0 +1,32 @@
+{
+  "seeds": [467, 468, 469],
+  "encoder": {
+    "repo": "sentence-transformers/all-mpnet-base-v2",
+    "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "path": "artifacts/encoder/all-mpnet-base-v2",
+    "max_length": 384,
+    "dimension": 768,
+    "chunk_overlap": 0,
+    "chunk_cap": null,
+    "pooling": "normalized mean tokens including specials; token-count-weighted mean chunks; L2 normalize",
+    "empty": "zero vector plus presence=0",
+    "component_version": 1,
+    "batch_size": 32,
+    "dtype": "float32"
+  },
+  "history_window": 3,
+  "C_grid": [0.1, 1.0, 10.0],
+  "vectorizer": {
+    "ngram_range": [1, 2], "min_df": 2, "max_features": 50000,
+    "sublinear_tf": true, "lowercase": true, "norm": "l2"
+  },
+  "neural": {
+    "hidden_grid": [64, 128], "learning_rate_grid": [0.001, 0.0003],
+    "dropout": 0.2, "weight_decay": 0.0001, "gradient_clip": 1.0,
+    "max_epochs": 30, "patience": 5, "batch_steps": 128,
+    "batch_trajectories": 16, "class_weight": "balanced",
+    "optimizer": "AdamW", "scaling": "training-fitted StandardScaler"
+  },
+  "bootstrap_replicates": 2000,
+  "validation_folds": 3
+}

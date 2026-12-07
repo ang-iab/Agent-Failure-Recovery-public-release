@@ -1,0 +1,223 @@
+{
+  "analysis_hashes": {
+    "results/history_models/analysis_plan.json": "4a0dc158ba20ab8ae82601681c91e4354e27361a5403129fb62693905ce047ff",
+    "results/history_models/grouped_validation.csv": "58bd1b8297132c4aeb851c5a422190a0c47fbf7c453a0de9c3e55de5a6e41d6d",
+    "results/history_models/manual_review.json": "707781d31735aeb6b40c51129087bb4f05381805c6627cccde1634231ee10958",
+    "results/history_models/selection.json": "5af06b71e44d93c871425ed3e3e53b7d51f6ac7abeb53c74a7d98b79ca79ea76"
+  },
+  "checkpoint_hashes": {
+    "artifacts/models/history_models/E0_C0p1_s467.joblib": "55eb605ef5320f4db1ef65f654fb12f441d7ea93a131e2a89f69ae2b73c264d1",
+    "artifacts/models/history_models/E1_k0_h128_lr0p001_s467.pt": "7b944d9e5a6e4fb771ae354035688e3163cbcf9df45477878b5167910a63e780",
+    "artifacts/models/history_models/E1_k0_h128_lr0p001_s468.pt": "1d39a40012eb7892ba9745faa498f8504a0ac83510015022a74b0ffd7289a7f5",
+    "artifacts/models/history_models/E1_k0_h128_lr0p001_s469.pt": "abd74c1deb3bf3496c27e91ce44288927d948949ed80a92adc533b0f4f3b5cf2",
+    "artifacts/models/history_models/E1_k0_h544_lr0p001_s467.pt": "54cb4df843dee101e05a11e41ab2ea2005229a631a01a6f8a917189da38a5368",
+    "artifacts/models/history_models/E1_k0_h544_lr0p001_s468.pt": "f3b0b84db4713f50f5cf34c3232e2bbe5cfe9e9b7dc47096699dd6984cd28e47",
+    "artifacts/models/history_models/E1_k0_h544_lr0p001_s469.pt": "905103f4c30a207993c2451226e2c41307640eb822df1dd463c79b97a3899991",
+    "artifacts/models/history_models/E2_k3_h128_lr0p0003_s467.pt": "cae0b8b967ac910ac26a2d9d0ce35bdbf1d140bb03a340d747835e2c5e097b56",
+    "artifacts/models/history_models/E2_k3_h128_lr0p0003_s468.pt": "4770b9ef9cdae51cfe054ea5f571b2cd8063e84cfdd933d360c79f5fa1e7c61f",
+    "artifacts/models/history_models/E2_k3_h128_lr0p0003_s469.pt": "d16b7893cb330fd695da590e80c00fe6526fc805e1c1b914c96e543771587e9d",
+    "artifacts/models/history_models/E2_kfull_h128_lr0p0003_s467.pt": "5fc18e3edc02e3f1d3678d098ffd3b1b3fc75d327b0062dc1a52d9fcade25912",
+    "artifacts/models/history_models/E2_kfull_h128_lr0p0003_s468.pt": "afcf827b8fe6edd112146cec7a3f9c8bca1a033ee412e7b77eda2dbfdc4af5f0",
+    "artifacts/models/history_models/E2_kfull_h128_lr0p0003_s469.pt": "18e7da5c72fcdcf5967981c8a6e90273e7bc2b284cabac43de0d5519869fba3e",
+    "artifacts/models/history_models/E3_k0_h128_lr0p0003_s467.pt": "defd860a4e8a72481a762585a9c9ca6cbaa2d0d970c9cac4ce2dee3ea79c6a19",
+    "artifacts/models/history_models/E3_k0_h128_lr0p0003_s468.pt": "fddda09fb89f77d6d4e055817e8dbaab88229bd0eaa109f0ca9ce2f349c78540",
+    "artifacts/models/history_models/E3_k0_h128_lr0p0003_s469.pt": "75139e4ac98ab8c2df6af797b2724b80fdf9b0c8de301e2f592c7b002862f76f",
+    "artifacts/models/history_models/E3_k1_h128_lr0p0003_s467.pt": "03d2860782d41ce62029148227b479524e1b2b87bbf1d0758a77286b4e472ca0",
+    "artifacts/models/history_models/E3_k1_h128_lr0p0003_s468.pt": "93fdf555699be3bceffd46d71d7c2177861a0d36dbafe647942b879ecbd5be56",
+    "artifacts/models/history_models/E3_k1_h128_lr0p0003_s469.pt": "8b26cc89d033b35dca35e115ee4499c8d432ab3b2d8e8a6a623a90d73b3e5fe3",
+    "artifacts/models/history_models/E3_k3_h128_lr0p0003_s467.pt": "7b611f0d88694d874cc23aef84545ad16443f19c962bffe603b90294cc9f35f6",
+    "artifacts/models/history_models/E3_k3_h128_lr0p0003_s468.pt": "684754fa1eb01773533a22d7464926fa22da4886fba3e4847222a10fcb08fe69",
+    "artifacts/models/history_models/E3_k3_h128_lr0p0003_s469.pt": "7ca50ee389ab73830c973b9e35c38e57b86c996e6cc7fe4d74acd611e6ecc783",
+    "artifacts/models/history_models/E3_kfull_h128_lr0p0003_s467.pt": "8f34bc06761e0ce57060ce22932bb7d7aa1bb4978b6621454ab291eca3b99ecd",
+    "artifacts/models/history_models/E3_kfull_h128_lr0p0003_s468.pt": "b95fc11b0b5bc33c7b273154e6fb9da63bee368db58c1d28c6e6d36e61cf3d1e",
+    "artifacts/models/history_models/E3_kfull_h128_lr0p0003_s469.pt": "a89f640ab07a582f0b934237cb666368a7b6d0191c04ca9d47957b0d73f1d994",
+    "artifacts/models/history_models/L0_C10_s467.joblib": "46ba0dffe5d580824f5627e9914ae7622b9d3dfc4a6666b4320937c661b6943e",
+    "artifacts/models/history_models/L1_C1_s467.joblib": "34b309989f076c466ed34c2635b85ce25155b3fa2fa396a138bb80743c46a068"
+  },
+  "config": {
+    "C_grid": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "bootstrap_replicates": 2000,
+    "encoder": {
+      "batch_size": 32,
+      "chunk_cap": null,
+      "chunk_overlap": 0,
+      "component_version": 1,
+      "dimension": 768,
+      "dtype": "float32",
+      "empty": "zero vector plus presence=0",
+      "max_length": 384,
+      "path": "artifacts/encoder/all-mpnet-base-v2",
+      "pooling": "normalized mean tokens including specials; token-count-weighted mean chunks; L2 normalize",
+      "repo": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+    },
+    "history_window": 3,
+    "neural": {
+      "batch_steps": 128,
+      "batch_trajectories": 16,
+      "class_weight": "balanced",
+      "dropout": 0.2,
+      "gradient_clip": 1.0,
+      "hidden_grid": [
+        64,
+        128
+      ],
+      "learning_rate_grid": [
+        0.001,
+        0.0003
+      ],
+      "max_epochs": 30,
+      "optimizer": "AdamW",
+      "patience": 5,
+      "scaling": "training-fitted StandardScaler",
+      "weight_decay": 0.0001
+    },
+    "seeds": [
+      467,
+      468,
+      469
+    ],
+    "validation_folds": 3,
+    "vectorizer": {
+      "lowercase": true,
+      "max_features": 50000,
+      "min_df": 2,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "norm": "l2",
+      "sublinear_tf": true
+    }
+  },
+  "data_hashes": {
+    "data/processed/dev.jsonl": "6686555a2f8b7643d81d45aae0ccf060136eb8ffac18ddf70be466a7c00a4996",
+    "data/processed/test.jsonl": "eb7b20264a157b6bf9d91c33428d1b21bf4edd955a22669ee71bcfd83dd6eac9",
+    "data/processed/train.jsonl": "2ce25a9376fcdbd5b3a3e82f40fce1b2e0e8f96162aa72fb0554ca15f65639f1"
+  },
+  "frozen_at_utc": "2026-11-03T06:16:58.236079+00:00",
+  "refit_policy": "No refitting on development; selected training-only checkpoints retained.",
+  "representation_hashes": {
+    "artifacts/encoder/all-mpnet-base-v2/config.json": "d46a3e04ded82bba22528424480697d394eeda6a27484e08c5bb2bdf5906cfa0",
+    "artifacts/encoder/all-mpnet-base-v2/model.safetensors": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658",
+    "artifacts/encoder/all-mpnet-base-v2/sentence_bert_config.json": "cabfacded9272091a06ff595a46ef027a76ddf4ac9e77d0fcf11c605748f1667",
+    "artifacts/encoder/all-mpnet-base-v2/tokenizer.json": "b8be2c30ba5dd723a6d5ee26d013da103d5408d92ddcb23747622f9e48f1d842",
+    "artifacts/representations/405767af62c5b1de294a6463fc59a4bf0a2dc9599376340130e2653784d7443f/dev.npz": "a80888e0904cf4da98fd10157ac9597ea27d06301defad6b2d2d64492ef6b3b7",
+    "artifacts/representations/405767af62c5b1de294a6463fc59a4bf0a2dc9599376340130e2653784d7443f/train.npz": "a3624edb5877ee26f53057ec3ca4186918e84cae7a3d3092bd562835ab500f30"
+  },
+  "seed_policy": "all three fixed seeds reported individually and as mean/sample SD; no probability ensemble",
+  "selection": {
+    "candidates": [
+      "L0_C0p1_s467",
+      "L0_C1_s467",
+      "L0_C10_s467",
+      "L1_C0p1_s467",
+      "L1_C1_s467",
+      "L1_C10_s467",
+      "E0_C0p1_s467",
+      "E0_C1_s467",
+      "E0_C10_s467",
+      "E1_k0_h64_lr0p001_s467",
+      "E1_k0_h64_lr0p0003_s467",
+      "E1_k0_h128_lr0p001_s467",
+      "E1_k0_h128_lr0p0003_s467",
+      "E2_k3_h64_lr0p001_s467",
+      "E2_k3_h64_lr0p0003_s467",
+      "E2_k3_h128_lr0p001_s467",
+      "E2_k3_h128_lr0p0003_s467",
+      "E3_kfull_h64_lr0p001_s467",
+      "E3_kfull_h64_lr0p0003_s467",
+      "E3_kfull_h128_lr0p001_s467",
+      "E3_kfull_h128_lr0p0003_s467"
+    ],
+    "capacity_control": {
+      "hidden": 544,
+      "rationale": "nearest multiple-of-32 width matching selected GRU parameter count; current MLP learning rate inherited"
+    },
+    "criterion": "development macro-F1; ties smaller capacity then ID",
+    "history_sweep_family": "E3",
+    "history_sweep_rationale": "highest mean development macro-F1 of E2/E3; fixed selected hidden size and learning rate across k",
+    "matched_full_pool_rationale": "Development k=3 GRU did not beat pooled k=3; add full-prefix pooled control at unchanged E2 hyperparameters to separate longer information from recurrence. No encoder or parameter search.",
+    "models": {
+      "E0": [
+        "E0_C0p1_s467"
+      ],
+      "E1": [
+        "E1_k0_h128_lr0p001_s467",
+        "E1_k0_h128_lr0p001_s468",
+        "E1_k0_h128_lr0p001_s469"
+      ],
+      "E1wide": [
+        "E1_k0_h544_lr0p001_s467",
+        "E1_k0_h544_lr0p001_s468",
+        "E1_k0_h544_lr0p001_s469"
+      ],
+      "E2": [
+        "E2_k3_h128_lr0p0003_s467",
+        "E2_k3_h128_lr0p0003_s468",
+        "E2_k3_h128_lr0p0003_s469"
+      ],
+      "E2_kfull": [
+        "E2_kfull_h128_lr0p0003_s467",
+        "E2_kfull_h128_lr0p0003_s468",
+        "E2_kfull_h128_lr0p0003_s469"
+      ],
+      "E3": [
+        "E3_kfull_h128_lr0p0003_s467",
+        "E3_kfull_h128_lr0p0003_s468",
+        "E3_kfull_h128_lr0p0003_s469"
+      ],
+      "E3_k0": [
+        "E3_k0_h128_lr0p0003_s467",
+        "E3_k0_h128_lr0p0003_s468",
+        "E3_k0_h128_lr0p0003_s469"
+      ],
+      "E3_k1": [
+        "E3_k1_h128_lr0p0003_s467",
+        "E3_k1_h128_lr0p0003_s468",
+        "E3_k1_h128_lr0p0003_s469"
+      ],
+      "E3_k3": [
+        "E3_k3_h128_lr0p0003_s467",
+        "E3_k3_h128_lr0p0003_s468",
+        "E3_k3_h128_lr0p0003_s469"
+      ],
+      "E3_kfull": [
+        "E3_kfull_h128_lr0p0003_s467",
+        "E3_kfull_h128_lr0p0003_s468",
+        "E3_kfull_h128_lr0p0003_s469"
+      ],
+      "L0": [
+        "L0_C10_s467"
+      ],
+      "L1": [
+        "L1_C1_s467"
+      ]
+    },
+    "screen_seed": 467
+  },
+  "source_hashes": {
+    "configs/history_models.json": "77dff61b381be99b41c00a221867503f729564c372163b1fff9808c5fd57a027",
+    "src/agent_error/__init__.py": "b3c495b9d7d27c0451c5dcb5e90a5acbe0bf00f491d62dcee627fa48b6cd3024",
+    "src/agent_error/data.py": "632bdfe6a9d82bfd5649243b7ca9f13330009b9e72e85407732634101d024aba",
+    "src/agent_error/evaluation.py": "c80ba498af2e6f7d9c23131dbad40339c60196d68a60ff4cedd8f948ba039927",
+    "src/agent_error/experiment.py": "17ca0a62a05401d75569595b9bdad428e3ff4d9245c3bd6271b08ff9e15a8ad2",
+    "src/agent_error/history_analysis.py": "f940c8cc3df6ddf97c5b246b2592409e75451bbea60de9576060ace5cdef9b26",
+    "src/agent_error/history_experiment.py": "f543a843b7d4897652d389349a6f4d7c0c34b1561ead6f0cb7c6c6e084f58bf5",
+    "src/agent_error/history_linear.py": "7411004df4be7b9b615d308acf5b4f846c6d32d5fdf2323fe61e37d7ab8495bf",
+    "src/agent_error/history_neural.py": "fa5adeb0dcdd8e158a6eea2a227e93292923623b116945e9abb0c934a650b362",
+    "src/agent_error/history_reporting.py": "069baaf52f74501df593b40533e5bc6dc6cc08a4aa0df0b6d3a9078d8e96390a",
+    "src/agent_error/io.py": "b57d80ce39db16e810f6a550221e098cfed1d7c7cc51636652f8cb5e2a5515cc",
+    "src/agent_error/models.py": "791c52aec51ec7096a3237f73607e2613586411556cc07592ea138897216d715",
+    "src/agent_error/outputs.py": "218254fd5928b784196eeccf97c2772c70f72c7c743ade24d1d175f147eb6005",
+    "src/agent_error/prepare.py": "4104c96f86e9661709bb7b0b357119882e6f25078927f4c76b2e259a0fffe47f",
+    "src/agent_error/representations.py": "0c1314e1db59410024a596d1f216ff632d25bc83fec66bb2f64ff85a6ab2a590",
+    "src/agent_error/splitting.py": "749229752c23117e18a721b6e16652ea7af5c6d2448f3041dcf813a3ef8d9679"
+  },
+  "split_manifest_hash": "ec4e9b857af09509f9b1aac7a8d0f77dafc2f2e3f6b1c4e04722e9353285c2b8",
+  "test_exposure": "Original baseline test metrics previously reported. This is a single additional predeclared round, not a pristine confirmatory evaluation."
+}

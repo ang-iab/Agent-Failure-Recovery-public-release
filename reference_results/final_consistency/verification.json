@@ -1,0 +1,21 @@
+{
+  "changed_prior_artifacts": [],
+  "human_responses_ingested": false,
+  "isolated_reproduction": {
+    "C_E_or_test_inference": false,
+    "all_S_probabilities_bitwise_equal": true,
+    "all_checkpoint_tensors_bitwise_equal": true,
+    "bank": "outer1__Wh_both__seed467__rate0.0003",
+    "epochs_compared": 20,
+    "max_absolute_probability_difference": 0.0,
+    "not_an_independent_experiment": true
+  },
+  "prediction_label_group_joins": 138460,
+  "prior_hashed_artifacts_preserved": 89,
+  "review_inputs_verified": {
+    "extraction": 20,
+    "final_model": 18
+  },
+  "selected_checkpoints": 72,
+  "test_access": false
+}

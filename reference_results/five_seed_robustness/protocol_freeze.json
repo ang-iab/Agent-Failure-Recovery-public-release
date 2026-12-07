@@ -1,0 +1,140 @@
+{
+  "configuration": {
+    "added_seeds": [
+      470,
+      471
+    ],
+    "additional_development_fits": false,
+    "all_seeds": [
+      467,
+      468,
+      469,
+      470,
+      471
+    ],
+    "base_results": "results/final_consistency",
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 947,
+    "calibration_targets": [
+      0.1,
+      0.2
+    ],
+    "confidence_level": 0.95,
+    "contrast_direction": "second minus first",
+    "contrasts": [
+      [
+        "Wh",
+        "Wh_both"
+      ],
+      [
+        "Wh_counts",
+        "Wh_both"
+      ],
+      [
+        "Wh_capacity",
+        "Wh_both"
+      ]
+    ],
+    "device": "cpu",
+    "early_stopping": false,
+    "epochs": 20,
+    "families": [
+      "Wh",
+      "Wh_both",
+      "Wh_counts",
+      "Wh_capacity"
+    ],
+    "learning_rates": [
+      0.0003,
+      0.001
+    ],
+    "max_new_banks": 48,
+    "max_parallel_workers": 3,
+    "modify_polished_report": false,
+    "new_feature_extraction_or_encoding": false,
+    "original_test_authorized": false,
+    "plans": [
+      "outer1",
+      "outer2",
+      "outer3"
+    ],
+    "post_hoc_exploratory": true,
+    "retained_seeds": [
+      467,
+      468,
+      469
+    ],
+    "selector": "S macro-F1; exact ties smaller learning rate, earlier epoch, candidate ID",
+    "stage": "five_seed_robustness_v1",
+    "stopping_rule": "Complete the fixed 48-bank matrix and five-seed analysis regardless of interval signs. No replacement seeds or further fits.",
+    "torch_threads": 2
+  },
+  "feature_manifest_sha256": "99a876e67256e944301743373537e71811736f3966eba8b81aa87f2bda6cce13",
+  "frozen_utc": "2026-12-07T00:50:37.696013+00:00",
+  "new_banks_started": 0,
+  "partition_manifest_sha256": "026f95b507f3503179d6bf841175803c62bd8fe207fe51ba3a4a0f19324f1983",
+  "partitions_sha256": "327bc991c6eb24faecda8483ce82362459815ea64c41880d5ae32c4239ca8846",
+  "post_hoc_exploratory": true,
+  "reuse_manifest_sha256": "0e8d5eec93c8a7b2d1772641c8d07cbb60db172a83f30e78e1b8aa973fcc5813",
+  "seed_provenance_sha256": "e1fa3aee0c1881f6804b15e10949857e83956d22a9f00b60095d05491a2d8128",
+  "source_hashes": {
+    "configs/final_consistency/protocol.json": "6a413dd5546e66a6d7881ac464d030c40280a1e76cd9064de4a947d8e1dff656",
+    "configs/five_seed_robustness.json": "62c0b5889007b9ed320f843fb53e136137e403c89e0c5cb848bc3901701f5eda",
+    "docs/final_consistency_protocol.md": "f9ec7ffc638cad19f144ce3bce4f0059910b8b933b5b5da3ffc85e7e35a08bfb",
+    "docs/five_seed_robustness_protocol.md": "c06fc057d15b9ffaa28a894bca759a1d1e72941d9fc09bbdab8cb9648d9bc8ee",
+    "src/agent_error/episodes/__init__.py": "9626623917988686987425b3c29311de2c83b0759424ea67e6117bbdcf7910e1",
+    "src/agent_error/episodes/analysis.py": "de9fcc87a8ad86b2c31be9b118a5a631e16df67cbd257edcda1fccc80fbd4f82",
+    "src/agent_error/episodes/common.py": "8c8b74727e235a667a82842f68a9c49b5e396891973d8077f6e6bbaa2080a2b7",
+    "src/agent_error/episodes/continuation.py": "e310b953bb351892b7293835000988fb7441a1f0515710162849ddd656a31d4d",
+    "src/agent_error/episodes/metrics.py": "f46284a14df311d11a01d4ebd52d1075373b46200960dd48e033a40dba315fc8",
+    "src/agent_error/episodes/models.py": "57236cd056f75df1c7107da3f9bb4fcfba05ffa23076c7dbda55f41dc4c8cec4",
+    "src/agent_error/episodes/predictions.py": "9a21b36518572312edfe3b7bd9862566319c7ee86162ed8cd638a64ea86bd3a2",
+    "src/agent_error/episodes/reanalysis.py": "8b3a0c2c7c7e4f8d3484bea1932f6c0209088c04fdbec5cb3d50992461eb615d",
+    "src/agent_error/episodes/relations.py": "ee2a863f77f2fe0f409b1f768fa9178dc2717e6e6e40206b738e76cff5b82d0c",
+    "src/agent_error/episodes/reporting.py": "0fb3a18cb962c1234744b6f7759f13be69760230a0338076610394f5b5d5c5f3",
+    "src/agent_error/episodes/reproduce.py": "b4e2425720340bd2372afb2062e0b3d5640eec3aa22d4b2eaeb36d1facaafb54",
+    "src/agent_error/episodes/review.py": "132796430b3affe73c95ba52228da43c07693283d7021f9ea3277a232c2eba57",
+    "src/agent_error/episodes/run_one.py": "7395e042452709ff70f1de4931bff55925e14e2d411bb8439368a860a3b3fb3d",
+    "src/agent_error/episodes/runs.py": "b4913abbd799f27554d411e1c6176fc68fb7f7463110b6c318196b79f398ef99",
+    "src/agent_error/episodes/sanity.py": "827f1b159ca72f5d7ed5b8b2cd7d1e32aa9171085260b37e6744eb6ea00d1c95",
+    "src/agent_error/episodes/supplement.py": "9ac82c52c47b96162492c540187f7b48d3d4dbb7978fc68b142679d5f42c8f85",
+    "src/agent_error/episodes/training.py": "c89f3d75448fce904302b797490c5255f06da145fdc425420aace17625a759e5",
+    "src/agent_error/episodes/uncertainty.py": "e791f87c746854dae7d3f5e38c221cea2e11241c379d99f667072c37ff129e8e",
+    "src/agent_error/episodes/verify.py": "73e52a101b0ae50c4ca7470a6254a378a34ef45fa5612a031fe4c9c14a7589f7",
+    "src/agent_error/evaluation.py": "c80ba498af2e6f7d9c23131dbad40339c60196d68a60ff4cedd8f948ba039927",
+    "src/agent_error/evidence/memory.py": "dcc73053c74e8b81ca09ec085d39157035e6029a279f4bc0f8250f04731df247",
+    "src/agent_error/evidence/models.py": "bf3d57c6fbb863bb7e4f20debac7d81c51cec5f9db92820a1ccde8cd030d633c",
+    "src/agent_error/evidence/training.py": "05ec8952a7fe1b07bde7249c1ecff5426f2c5e00ed0890c6e4f0ed116f0e17ff",
+    "src/agent_error/final_consistency/__init__.py": "6506bb29c0ab13fc85ca6650d9d4932f9e986184747237dc5fc23ac8331f182a",
+    "src/agent_error/final_consistency/analysis.py": "11dab03596b4dd42ccbd021cc8ef5fbc07c305077ce575b84adda3086e5715c1",
+    "src/agent_error/final_consistency/banks.py": "52014e93ff590f0a5970ac677b5f7769e85633f833a6276069257cdc2a24f992",
+    "src/agent_error/final_consistency/common.py": "b1a1c6c42866f388b7de4cd0431cad1201c922bff7d84fe5610265f0557a0b66",
+    "src/agent_error/final_consistency/evaluate.py": "a0a4c8395e709380b92226d1bdf977b0754e5ca9c7219cae78d7f344783e8fd4",
+    "src/agent_error/final_consistency/extraction.py": "7c1e5f6a773fb32d0b36f3b445d136bb0342196d5ffbfe5f027ff6e12aedcfbe",
+    "src/agent_error/final_consistency/features.py": "5d5bace0598d7a33121172e0109a46f6e477f7e711b574901a11dbe61f8379a8",
+    "src/agent_error/final_consistency/models.py": "309455a02d108e47ca5415428a1b11b8602314b3e56c508592af8c88f721d3d0",
+    "src/agent_error/final_consistency/prepare.py": "d2bb16e40b5e4aa11815910753185d598d5d38c9efda12524dfbbe14864ce558",
+    "src/agent_error/final_consistency/reproduce.py": "fed195f7a017eeb66532f0ac7556328999ce16a603e51a08045556c47966625d",
+    "src/agent_error/final_consistency/review.py": "ddfd0d8ff98a909a9be121f7c41c050c08b946ad43b72ece06e63c8813a2b01f",
+    "src/agent_error/final_consistency/verify.py": "e27d6533ff1a338391da0d4acaee704595b788deb245700a4058c52c110f2314",
+    "src/agent_error/five_seed_robustness/__init__.py": "750a0d77973cca5e049b9547c26579cf371404ea592295789f6306e474d9e1bf",
+    "src/agent_error/five_seed_robustness/analysis.py": "72494f02f8797e0c67ad44a9ff769db3c301690e4f7cacbcaa551290f9f44c2f",
+    "src/agent_error/five_seed_robustness/common.py": "e818be3687784365139f4e7b4aa150c0f372de050b965db2b4bcfeacd04adba5",
+    "src/agent_error/five_seed_robustness/runner.py": "aaf37519eedd94ead98da31d59d16de2f4866b3bf1a6b865e200078baae66a2c",
+    "src/agent_error/history_neural.py": "fa5adeb0dcdd8e158a6eea2a227e93292923623b116945e9abb0c934a650b362",
+    "src/agent_error/monitoring/__init__.py": "4bc267d08afc606cb89f8ebf87b9d60efb936f4e9cb125c7e3b85016341abf2c",
+    "src/agent_error/monitoring/analysis.py": "07f1dc4df10855bfd993af4d34ad6650c8807e68cb19e592576859125bffae5a",
+    "src/agent_error/monitoring/banks.py": "ab9b8112a1d5aa3caeb8cdbdd02eae384c1e3d766ca35f96a2dd1110a80f7a04",
+    "src/agent_error/monitoring/calibration.py": "48411e7eae6665a26ed280f8fc79f1262bfce22092ea3c120c39b38568683fcc",
+    "src/agent_error/monitoring/common.py": "e0bf3618681dd0144620fb62d6b7d5003ccb037f657ca94ec48820aae053d9a7",
+    "src/agent_error/monitoring/evaluate.py": "9783a5749aa3e0c3c1f1687065adbea26c124fcdea9e16032716061e4380aa29",
+    "src/agent_error/monitoring/extractor_audit.py": "3cefea5b0100e116582d7e2c464d2ee553ee019b7ca6bc4944e3f0d5a27faeb1",
+    "src/agent_error/monitoring/initialize.py": "5a1f1898fa5412465e53d454ef2c69ee4bfa0d5c663e46ec1572fdfd27fe06ef",
+    "src/agent_error/monitoring/plots.py": "8ef554a33f32d6a247eacf2964d6305df998e2c26f7e91115556f2bd7e533235",
+    "src/agent_error/monitoring/relations_v2.py": "6d16a4e2bd8a4bda82bb8471c61d491753ea0c0136056de8988db36b2f29b867",
+    "src/agent_error/monitoring/reporting.py": "e980ab5967812f081c5e68b1286093e38056efca526dce4a32c01c46cefd7da7",
+    "src/agent_error/monitoring/reproduce.py": "2c291ea37c575a0fad188cc72de76803e55ad3eb0ab9418306accf6e3d778028",
+    "src/agent_error/monitoring/selection.py": "6d43e58e891b50c67e58ac01c5f1bd896b1d8303c287bedc614e4f4ed06f5987",
+    "src/agent_error/monitoring/verify.py": "fbe9a1f08f4d15080e7f88b22afe124818dbe1f92a92ba002eccacc4be8460bf"
+  }
+}

@@ -1,0 +1,278 @@
+% CSCI 467 course template: https://www.overleaf.com/read/mmytwxqhzxsq
+% Complete source. All sections, tables, and author details are in this file.
+% The accompanying main.bib and unchanged course style files are required.
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+\usepackage[accepted]{icml2021}
+\icmltitlerunning{History-Aware Error Detection in Multi-Step Tool-Using Agents}
+\begin{document}
+\twocolumn[
+\icmltitle{History-Aware Error Detection in Multi-Step Tool-Using Agents}
+\begin{icmlauthorlist}
+\icmlauthor{Ang Qi}{}
+\end{icmlauthorlist}
+\vskip 0.3in
+]
+
+\begin{abstract}
+An agent can complete a tool call yet violate a visible requirement, or receive an error while making a reasonable verification attempt. We train detectors to label steps incorrect, neutral, or helpful using information visible immediately after each action. Two nonlinear branches extend an attention-based history model (Wh) over a frozen text encoder: one checks required tool arguments, and the other compares related single-call attempts. Across three seeds on reused task-grouped folds, combined macro-F1 is $0.5302$ versus $0.5105$ for matched Wh (paired $95\%$ difference interval $[-0.0076,0.0450]$); count and capacity controls reach $0.5336$ and $0.5290$. In this three-seed comparison, calibration targets a nominal $10\%$ clean-trajectory false-alarm rate: timely detection rises from $12.08\%$ to $13.56\%$ (interval spanning zero), while actual false alarms rise from $7.96\%$ to $8.46\%$. A post hoc five-seed extension again leaves all three classification contrasts uncertain. An AI-assisted review of $18$ development steps and eight extraction records illustrates distinctions among execution status, policy compliance, and useful progress. These exploratory findings highlight the value of matched controls and motivate tracking evidence across steps.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:introduction}
+Tool-using agents search, transact, and respond. A successful booking may omit a requirement; a failed lookup may reasonably verify information. Execution status alone cannot establish decision quality.
+
+We train a separate supervised \emph{detector} to label recorded assistant steps incorrect/harmful ($-1$), neutral/exploratory ($0$), or correct/helpful ($+1$). The agent generated the trajectory; the detector judges each step after its immediate tool results, without future turns. Evaluation is offline, with no intervention or repair. Step classification differs from timely monitoring: recognizing an extended error does not ensure prompt detection with few false alarms.
+
+Earlier matched development comparisons favored history, whereas gating and heuristic relations did not consistently help. We ask whether \emph{explicit comparisons of visible requirements and related attempts add useful information}. Our backbone, Wh, combines current evidence with selected earlier actions and results through attention. Its variants share the backbone architecture and selection rule but learn weights independently; the text encoder remains frozen.
+
+Two midterm review cases motivate the branches. \textbf{H1 (specification mismatch):} a booking omitted required \texttt{travel\_cost} despite tool success; earlier detectors predicted helpful against supplied incorrect. \textbf{H2 (action revision):} a revised search returned relevant evidence but was predicted neutral against supplied helpful. Required-key checks and attempt comparisons turn these hypotheses into learned score adjustments; matched count and capacity controls test alternative explanations for any gain.
+
+The combined model's higher mean does not establish an overall or comparison-specific advantage, and monitoring remains difficult. The original test was examined earlier and stays locked; final OOF comparisons reuse studied training folds. Our diagnostic review identifies possible representation gaps for future work.
+
+Code, data, and reproduction instructions are linked below.\footnote{\raggedright
+Code: \url{https://github.com/ang-iab/Agent-Failure-Recovery}.\par
+Data: \href{https://huggingface.co/datasets/LulaCola/AgentProcessBench}{\texttt{LulaCola/AgentProcessBench}}.\par
+}
+
+\section{Related Work}
+\paragraph{Process supervision and error localization.}
+Process supervision evaluates intermediate steps. \citet{lightman2023verify} compare step and outcome supervision in mathematical reasoning, where logical errors and costly feedback motivate process reward models. \citet{zheng2025processbench} introduce expert-annotated first-error locations and find poor generalization to harder mathematics. Our setting adds evolving requests, tool results, and neutral exploration. We evaluate complete error stretches; a plausible final answer does not ensure reliable localization.
+
+\paragraph{Tool-use process quality.}
+AgentProcessBench supplies step-level annotations \citep{fan2026agentprocessbench}, including neutral exploration and an error-propagation convention for steps dependent on earlier mistakes. A locally sensible call may inherit an incorrect label, while a failed call may be reasonable. We retain released labels, exclude privileged metadata, and use required-argument checks as learned features, without attempting to reproduce the benchmark's large-verifier results.
+
+\paragraph{Failure attribution.}
+\citet{zhang2025attribution} identify which agent and step caused a multi-agent failure. On Who\&When, their best step accuracy is $14.2\%$, versus $53.5\%$ for identifying the agent. Attribution inspects a completed failure log; our prefix-only classifier sees no future turns, and an incorrect label or revised call does not establish causal origin.
+
+\paragraph{Representations and selective context.}
+Sentence-BERT reduces pairwise encoding cost through reusable embeddings \citep{reimers-gurevych-2019-sentence}; we use frozen MPNet embeddings \citep{song2020mpnet,mpnetmodelcard}. Pooling is economical but can blur entity, field, and value associations. Our detector applies hierarchical attention's selection of informative units \citep{yang2016hierarchical}, without introducing a new attention architecture. Bounded retrieval can omit evidence, and attention weights do not establish why a prediction was made \citep{jain2019attention}. We therefore test explicit comparisons against matched count and capacity controls, retaining the encoder and backbone architecture.
+
+\section{Dataset and Evaluation}
+\paragraph{Data and visible inputs.}
+AgentProcessBench contains $1{,}000$ trajectories and $8{,}509$ labeled assistant steps across BFCL, GAIA, HotpotQA, and tau2. A trajectory is one recorded task attempt; a step is an assistant message or action, with associated tool responses serving as evidence. The original task-grouped $70/15/15$ split has $700/150/150$ trajectories, $5{,}959/1{,}227/1{,}323$ steps, and $129/30/30$ task components. Components keep related or duplicated tasks together, including twelve telecom tasks, so they cannot cross split boundaries. Class counts in label order $(-1,0,+1)$ are $(1{,}877,300,3{,}782)$, $(379,50,798)$, and $(454,102,767)$. Neutral is a rare supplied class for exploratory steps, not model uncertainty or abstention.
+
+Prediction follows the current action and its immediate tool results, before later assistant or user turns. Inputs include visible instructions and policies, user messages, the current action and results, and optionally earlier execution. Current-only models retain visible instructions. Future messages, private state, reference answers, outcomes, evaluator fields, and privileged top-level questions or schemas are excluded. Prior gold labels never determine features, retrieval, pairing, or resets, and schemas are used only when already present in allowed messages.
+
+\paragraph{Fitting, selection, and evaluation.}
+The original test split was examined in two earlier stages and remains locked, with no new test access or inference. We reuse three studied outer folds within the original training partition. Each fold separates complete components into fitting ($F$), selection ($S$), calibration ($C$), and evaluation ($E$). Only $F$ fits model weights, normalization, and class weights. $S$ selects hyperparameters and checkpoints by macro-F1; these choices are frozen before $C$ selects an alarm threshold, which is frozen before $E$ scoring. No refit uses $S$ or $C$. A separate development run fits $5{,}238$ training steps, reserves $721$ for calibration, and selects on $1{,}227$ development steps; those reviewed examples informed checkpoint selection but did not fit model weights.
+
+\paragraph{Classification and monitoring.}
+F1 balances precision and recall. Macro-F1 weights all three classes equally, exposing rare-neutral performance that accuracy can obscure. We also retain per-class precision, recall, F1, supports, confusion matrices, and exact argmax first-error localization.
+
+Monitoring asks whether errors are detected promptly without excessive false alarms. An alarm triggers when the incorrect-class probability exceeds a cutoff $\tau$: $A_t=\mathbb{I}[P(y_t=-1)>\tau]$. An error episode $[a,b]$ is a maximal consecutive run of $-1$ labels. Timely detection requires an alarm in $[a,\min(a+1,b)]$---onset or the next labeled step within the episode---whereas any-episode detection accepts an alarm anywhere in $[a,b]$. Single-step and terminal episodes remain counted, and post-exit alarms cannot rescue misses. Delays use ordinal assistant-step positions without interventions or gold-boundary resets.
+
+Clean-trajectory false-alarm rate (FAR) is the fraction of trajectories without incorrect steps that receive any alarm. Exit flags occur on the first non-incorrect step after an episode, and non-incorrect burden is the fraction of all non-incorrect steps flagged. Calibration ranks each clean trajectory's maximum score and chooses a conservative threshold permitting at most $\lfloor\alpha n_{\mathrm{clean}}\rfloor$ strict exceedances. We target nominal $\alpha=0.10$, with $0.20$ secondary on the same checkpoints. Because only $26$, $29$, and $28$ clean calibration trajectories from $11$, $10$, and $8$ components are available across folds, actual evaluation FAR need not meet the nominal target.
+
+\paragraph{Seeds and uncertainty.}
+Out-of-fold (OOF) predictions pool three outer folds separately for seeds $467$, $468$, and $469$; evaluated components are excluded from fitting. Reported means and sample standard deviations (SD) summarize training variability rather than forming a probability ensemble; fold-mean F1 is recorded separately. Paired $95\%$ intervals compare models on the same $2{,}000$ resamples of $129$ whole components, averaging seed-specific differences within each draw. These intervals capture task-sampling uncertainty conditional on the fitted models without adjusting for prior fold reuse, keeping all OOF comparisons exploratory.
+
+\section{Methods}
+\paragraph{From text to predictions.}
+Visible text embeddings yield three logits. Softmax gives probabilities; argmax predicts the class, while a separate threshold drives alarms.
+
+The frozen, revision-pinned \texttt{all-mpnet-base-v2} encoder yields $768$-dimensional vectors. Disjoint chunks contain at most $382$ content tokens plus two special tokens, encoded in bounded batches and cached. Instruction, action, and observation components each use a normalized, token-count-weighted mean, with zero vectors and indicators for missing components. Concatenation gives $2{,}307$ dimensions; pooling can lose links between fields and values despite encoding all allowed tokens.
+
+\paragraph{Baselines.}
+M0 predicts the training majority class. M1 and M2 use logistic regression on a combined term-frequency/inverse-document-frequency (TF-IDF) vector, without and with three preceding execution blocks, respectively. L0 separately normalizes instruction, action, and observation channels; L1 adds history. Vocabularies fit only $F$. Earlier controls used frozen-embedding linear and current-only or pooled-history multilayer perceptron (MLP) classifiers. A forward, one-layer, $128$-unit gated recurrent unit (GRU) \citep{cho-etal-2014-learning} summarizes full prefixes and classifies its state concatenated with the current vector. States reset between trajectories; padding is excluded.
+
+\begin{table}[t]
+\caption{Attention-based detector variants, each trained independently. The current-evidence path remains active in every variant.}
+\label{tab:attention_variants}
+\vskip 0.1in
+\begin{center}
+\begin{small}
+\begin{tabular}{ll}
+\toprule
+Variant & Three-class logits \\
+\midrule
+Wc: current evidence & $z_c$ \\
+Wh: selected history & $z_c + \mathbb{I}[H_t \neq \emptyset]\,d_t$ \\
+Wg: gated history & $z_c + g_t d_t$ \\
+\bottomrule
+\end{tabular}
+\end{small}
+\end{center}
+\vskip -0.1in
+\end{table}
+
+\paragraph{Current and historical attention.}
+Wc uses attention to weight current text chunks. A $64$-dimensional projection maps instruction and action vectors to query $q_t$; chunks receive learned projections and role embeddings. A fixed score combining lexical relevance, embedding similarity, and recency selects up to $24$ slots for instructions, action, and immediate observations. Attention summarizes them as $e_t$; an MLP maps $(q_t,e_t)$ and presence indicators to logits $z_c$.
+
+Wh reserves seven history slots plus a null option. Earlier action and result chunks cannot displace current evidence or repeat the full instruction prefix. Attention conditioned on $(q_t,e_t)$ forms $h_t$, using step age and user-change indicators. An MLP maps $(q_t,e_t,h_t)$ to adjustment $d_t$, added whenever history $H_t$ is nonempty. Wg scales $d_t$ by a learned sigmoid gate $g_t$ from the joined features, zero for empty history (Table~\ref{tab:attention_variants}). Independently trained Wh is not equivalent to fixing Wg's gate to one. Our refinement uses Wh's architecture.
+
+\paragraph{Required-key checks (H1).}
+A tool schema specifies argument names and requirements, yet a call can succeed while omitting a required argument. A bounded parser scans visible system and user messages for supported object or dictionary declarations. Given an explicit required-key list and parsed current call, it reports violation for missing keys or nonviolation when none is missing, including an explicitly empty list. Missing, ambiguous, conditional, or reference schemas are unavailable, not valid. Eight count features $s_t$ describe availability, violations, and required, supplied, and missing keys, retaining source provenance. Checks concern key presence, not values, policies, or facts, and never override labels.
+
+\paragraph{Related-attempt comparisons (H2).}
+We pair the current single-call block with the most recent unambiguously related single-call block to the same tool within three preceding assistant steps and the same user-request segment. Call and result IDs take precedence; a missing-ID fallback requires one compatible call and result. Parallel calls are unavailable. Read-like calls require identical typed arguments or matching explicit targets; changed targets prevent pairing. A malformed-read retry requires an adjacent prior structured error and matching normalized payload tokens. Non-read operations require matching event or transaction identity, beyond a shared customer or payment identifier. Pairing establishes comparability, not recovery.
+
+A shared nonlinear $64$-dimensional projection maps cached $1{,}536$-dimensional action and result vectors to $v_t=P([a_t;o_t])$ and prior $v_p$. Comparison inputs concatenate $v_t$, $v_p$, their difference $v_t-v_p$, their elementwise product $v_t\odot v_p$, and twelve availability, age, status, and argument-change features $r_t$. Unsupported execution status remains unknown; assistant-written imitations of tool responses are not observations. These observed-input features differ from earlier transition experiments' auxiliary training-label supervision.
+
+\paragraph{Combination, controls, and fitting.}
+The final scores add available branch adjustments:
+\begin{equation}
+z_t = z_{\mathrm{Wh},t} + m_{s,t}\,f_s(s_t) + m_{r,t}\,f_r(v_t, v_p, r_t),
+\label{eq:combined}
+\end{equation}
+where availability masks $m_s,m_r\in\{0,1\}$ zero unsupported adjustments. Both MLPs have $64$ hidden units and three outputs; count features use fixed log transforms and fitting-only standardization. Each branch is individually ablated. Wh has $177{,}670$ parameters, combined $294{,}220$; the encoder remains frozen without new encoding.
+
+Two matched controls share the masks and nominal $294{,}220$ parameters. The \emph{counts control} retains availability and count features but removes mismatch and change features and zeros paired content. The \emph{current-capacity control} supplies current content on both sides. Counts can correlate with labels, and the capacity control adds current-input processing. Independent fitting can change backbone predictions even when branches are unavailable.
+
+All Wh variants use class-weighted cross-entropy, AdamW, batch size $64$, backbone dropout $0.2$, weight decay $10^{-4}$, and gradient clipping at $1$. Class weight $w(c)=N_F/(3N_{F,c})$ upweights rare classes; $N_F$ counts fitting steps and $N_{F,c}$ counts class-$c$ steps. Minibatch loss divides summed weighted negative log probabilities by summed valid weights. Rates are $\{0.0003,0.001\}$; branch size is fixed, and all $20$ epochs are saved without early stopping. Selection maximizes $S$ macro-F1, breaking ties by smaller rate, earlier epoch, then candidate ID. No loss, encoder, or monitoring-selector search accompanies the branches. Combined minus matched Wh was prespecified before outer evaluation.
+
+\section{Experiments}
+\paragraph{Historical context.}
+Earlier project stages used different splits or training rules. Initial M0, M1, and M2 development macro-F1 scores were $0.2627$, $0.5513$, and $0.5357$ when fit on all $5{,}959$ training steps (both logistic models selected $C=10$). These full-training fits are not directly comparable to calibration-reserved development runs or final OOF results.
+
+\begin{table}[t]
+\caption{Archived matched development comparison (not new OOF scores). All models fit $5{,}238$ steps with a calibration reserve; the development set both selects checkpoints and reports scores. Neural entries show mean $\pm$ sample SD over $3$ seeds with early stopping (patience $4$, max $20$ epochs).}
+\label{tab:archived_dev}
+\vskip 0.1in
+\begin{center}
+\begin{small}
+\begin{tabular}{lcr}
+\toprule
+Model & Seeds & Macro-F1 \\
+\midrule
+L0 current lexical & 1 & $0.5652$ \\
+L1 lexical history & 1 & $0.5908$ \\
+Wc current evidence & 3 & $0.5234 \pm 0.0049$ \\
+Wh selected history & 3 & $0.6130 \pm 0.0047$ \\
+\bottomrule
+\end{tabular}
+\end{small}
+\end{center}
+\vskip -0.1in
+\end{table}
+
+Table~\ref{tab:archived_dev} shows that history improved both matched development comparisons. L0/L1 selected $C=1$ from $\{0.1,1\}$; Wc/Wh selected rate $0.0003$ from $\{0.0003,0.001\}$. Wh exceeded Wc by $0.0896$ (interval $[0.0409,0.1433]$), with selection exposure and added capacity. Earlier nested Wh and Wg scored $0.5214$ and $0.5097$; their common-rate development comparison did not establish a gating benefit. Broad relation features exceeded their count control by $0.0021$ ($[-0.0070,0.0089]$), and label-transition supervision was seed-sensitive. A separate monitoring-oriented selector increased Wh timely detection by $5.98$ percentage points, but not L1 or GRU. It does not replace this stage's macro-F1-selected baseline.
+
+\paragraph{Final training runs and development selection.}
+The main comparison used $120$ new $20$-epoch CPU runs (checkpoint banks): $108$ outer runs (six Wh variants $\times$ three folds $\times$ three seeds $\times$ two rates) and twelve seed-$467$ development runs. Fifteen verified L1 and GRU reference runs were reused: L1 searches $C\in\{0.1,1\}$; GRU uses rate $0.0003$ for $30$ epochs. All final Wh comparisons use matched CPU fits rather than archived GPU runs.
+
+Table~\ref{tab:new_dev} reports the new development search. Combined selects rate $0.0003$ at epoch $20$ ($0.6163$), below Wh ($0.6244$) and schema-only ($0.6403$). Combined and its primary contrast were prespecified, not chosen as development winners. Outer $S$ selects each fold and seed's rate and epoch before calibration.
+
+\begin{table}[t]
+\caption{New development selection (seed $467$ only). Each cell reports best macro-F1 (epoch) from a fixed $20$-epoch run; the larger score selects the learning rate. These are optimized selection scores, not OOF evidence.}
+\label{tab:new_dev}
+\vskip 0.1in
+\begin{center}
+\begin{small}
+\begin{tabular}{lcc}
+\toprule
+Model & Rate $0.0003$ & Rate $0.001$ \\
+\midrule
+Wh & $0.6207$ (18) & $0.6244$ (20) \\
+Wh + schema & $0.6403$ (12) & $0.6250$ (12) \\
+Wh + revision & $0.6066$ (19) & $0.6246$ (18) \\
+Wh + both & $0.6163$ (20) & $0.6113$ (18) \\
+Wh + counts & $0.6162$ (18) & $0.6116$ (11) \\
+Wh + current capacity & $0.6160$ (12) & $0.6317$ (16) \\
+\bottomrule
+\end{tabular}
+\end{small}
+\end{center}
+\vskip -0.1in
+\end{table}
+
+\begin{table*}[t]
+\caption{Original exploratory pooled OOF results at nominal $10\%$ clean-FAR calibration ($5{,}959$ held-out original-training steps per seed). Neural entries report mean $\pm$ sample SD across $3$ seeds after pooling folds within each seed; L1 is deterministic. L1 and GRU reuse verified reference predictions, whereas all Wh rows are new matched CPU fits. Timely detection requires an alarm at episode onset or the next labeled step within the episode.}
+\label{tab:final_oof}
+\vskip 0.1in
+\begin{center}
+\begin{small}
+\begin{tabular}{lrcccc}
+\toprule
+Method & Parameters & Macro-F1 & Timely (\%) & Clean FAR (\%) & Exit flags (\%) \\
+\midrule
+L1 lexical history & 380--419k & $0.4843$ & $21.5$ & $10.8$ & $3.2$ \\
+GRU full prefix & 1,248,003 & $0.5162 \pm 0.0117$ & $23.0 \pm 6.9$ & $12.4 \pm 2.2$ & $2.8 \pm 1.4$ \\
+Wh selected history & 177,670 & $0.5105 \pm 0.0090$ & $12.1 \pm 2.9$ & $8.0 \pm 1.1$ & $2.8 \pm 2.6$ \\
+Wh + schema & 178,441 & $0.5191 \pm 0.0049$ & $14.8 \pm 3.5$ & $9.3 \pm 3.0$ & $3.9 \pm 2.3$ \\
+Wh + revision & 293,449 & $0.5264 \pm 0.0085$ & $15.5 \pm 1.9$ & $8.3 \pm 1.6$ & $3.6 \pm 2.5$ \\
+Wh + both & 294,220 & $0.5302 \pm 0.0107$ & $13.6 \pm 1.0$ & $8.5 \pm 0.8$ & $3.4 \pm 0.6$ \\
+Wh + counts & 294,220 & $0.5336 \pm 0.0067$ & $13.8 \pm 3.3$ & $9.1 \pm 2.7$ & $3.4 \pm 1.9$ \\
+Wh + current capacity & 294,220 & $0.5290 \pm 0.0052$ & $14.9 \pm 6.8$ & $10.4 \pm 3.2$ & $3.9 \pm 2.4$ \\
+\bottomrule
+\end{tabular}
+\end{small}
+\end{center}
+\vskip -0.1in
+\end{table*}
+
+\paragraph{Classification and control comparisons.}
+Table~\ref{tab:final_oof} pools $5{,}959$ outer-evaluation steps per seed. Combined minus Wh is $+0.0198$ macro-F1 (computed from unrounded values), with a paired $95\%$ interval of $[-0.0076,0.0450]$. Seed-specific differences are $+0.0244$, $+0.0072$, and $+0.0276$, while all three fold-1 differences are negative. Incorrect-class F1 rises from $0.5069$ to $0.5499$ and neutral F1 from $0.2552$ to $0.2636$. However, combined trails the counts control by $-0.0034$ ($[-0.0116,0.0060]$) and exceeds current capacity by only $+0.0012$ ($[-0.0098,0.0118]$); schema-only and revision-only intervals against Wh also span zero. While zero-containing intervals do not prove equivalence, the observed increase cannot be attributed specifically to relational content.
+
+\paragraph{Sparse coverage and availability signals.}
+Branch coverage helps interpret the similar control scores. In the $5{,}238$-step development-fitting split, schema checks cover $1{,}037$ steps across $30$ components (all in BFCL), whereas revision pairs cover $184$ steps across $13$ components (GAIA $81/12$; tau2 $103/1$). Neither branch covers HotpotQA. Both pass our prespecified minimum-coverage threshold ($50$ steps across five components), though coverage alone does not validate extraction accuracy. In pooled OOF data, all $29$ missing-key cases are labeled incorrect, and of $197$ paired steps, $188$ are incorrect, six neutral, and three helpful; the counts control alone reaches $0.8680$ accuracy on this subset versus $0.8460$ for combined. Feature availability is associated with labels without establishing a benefit from comparing attempts. Only three OOF pairs have a prior structured error (one per class), leaving H2's intended helpful-retry behavior weakly tested.
+
+Schema-only and combined correct the known H1 motivation, which is not independent evidence, while every newly selected development model---including Wh---already labels H2 helpful. On the $4{,}563$ OOF steps where both branches are unavailable, Wh and combined score $0.5194$ and $0.5185$ macro-F1, illustrating that independently fitted models can differ even when both added adjustments are zero.
+
+\paragraph{Three-seed monitoring performance and compute.}
+At nominal $10\%$ calibration, timely detection rises from $12.08\%$ (Wh) to $13.56\%$ (combined), a $+1.48$-percentage-point difference with interval $[-0.25,3.48]$. Actual clean FAR rises from $7.96\%$ to $8.46\%$ ($+0.50$ points, $[-1.21,2.20]$). Any-episode detection moves from $15.63\%$ to $17.58\%$, meaning combined still misses $455$--$471$ of $563$ episodes depending on seed. Exit flags rise from $2.82\%$ to $3.36\%$, and non-incorrect burden from $2.96\%$ to $3.20\%$. At the secondary $20\%$ target on the same checkpoints, timely detection moves from $20.60\%$ to $21.43\%$ and clean FAR from $15.17\%$ to $14.43\%$, with the timely interval again spanning zero.
+
+The $120$ CPU runs used $24.66$ summed process-minutes ($1{,}479.3$ seconds) and $1.18$ GiB peak memory, excluding cached encoding. An isolated rerun reproduced tensors and $S$ probabilities bitwise; $67$ critical tests passed.
+
+\paragraph{Post hoc five-seed robustness.}
+After inspecting the three-seed results, we added two fixed seeds for the four models in Table~\ref{tab:five_seed}, keeping the folds, training, selection, calibration, and metrics unchanged and stopping at five seeds. The component bootstrap averages five seed-specific differences per draw and adds no independent tasks.
+
+\begin{table}[t]
+\caption{Post hoc five-seed extension on the same folds. Values are mean $\pm$ sample SD across five seeds; the original three-seed comparison remains in Table~\ref{tab:final_oof}.}
+\label{tab:five_seed}
+\vskip 0.1in
+\begin{center}
+\begin{small}
+\begin{tabular}{lc}
+\toprule
+Model & Five-seed macro-F1 \\
+\midrule
+Wh & $0.5055 \pm 0.0096$ \\
+Wh + both & $0.5301 \pm 0.0076$ \\
+Wh + counts & $0.5269 \pm 0.0173$ \\
+Wh + current capacity & $0.5212 \pm 0.0154$ \\
+\bottomrule
+\end{tabular}
+\end{small}
+\end{center}
+\vskip -0.1in
+\end{table}
+
+Combined's mean remains essentially unchanged at $0.5301$. Its differences from Wh, counts, and current capacity, computed from unrounded scores, are $+0.0246$ ($95\%$ interval $[-0.0038,0.0523]$), $+0.0032$ ($[-0.0082,0.0123]$), and $+0.0088$ ($[-0.0004,0.0157]$), respectively, with all three intervals spanning zero. At nominal $10\%$ calibration, timely detection rises from $12.54\%$ (Wh) to $15.77\%$ (combined) as actual clean FAR moves from $7.91\%$ to $9.25\%$. These point estimates show more detection with more false alarms. Training the $48$ added runs took $6.08$ elapsed minutes ($11.69$ summed process-minutes).
+
+\section{Discussion}
+\label{sec:discussion}
+\paragraph{Scope of the reviews.}
+The author conducted two AI-assisted diagnostic reviews of frozen development-model outputs and extraction records without modifying labels, inputs, or experimental choices. The model review examined $18$ development steps across $18$ task components and all four domains: twelve random errors from the seed-$467$ combined model, three corrections relative to Wh, and three regressions. These development steps informed checkpoint selection but not weight fitting. A separate extraction check audited eight of $20$ fitting-set records across eight components (two each for missing keys, satisfied keys, paired attempts, and unavailable checks) and found no discrepancies, including an explicit empty required-key list and two same-target pairs. Because both reviews are small, unblinded diagnostic samples---with $12$ extraction records left unreviewed---they illuminate qualitative failure modes rather than population prevalence or extractor accuracy.
+
+Only final-model case~2 has an available schema check (a nonviolation), and none has revision inputs. Both adjustments are zero in the other $17$ cases, including all six targeted comparisons. Prediction differences can arise from independently fitted backbone weights; these examples do not demonstrate a direct benefit from an active comparison branch.
+
+\paragraph{Execution status versus decision quality.}
+In case~1, an exchange uses a payment identifier absent from the retrieved account and omits the user's balance-verification request (messages $18, 20$--$22$). The flaw precedes the tool error: Wh predicts incorrect, whereas combined predicts helpful against supplied incorrect. Case~11 instead makes a reasonable authenticated lookup using the user's order identifier ($4$--$8$). The lookup fails, and both models predict incorrect against supplied helpful. Error text alone cannot separate an unjustified action from sensible verification.
+
+\paragraph{Resolved prerequisites versus unresolved violations.}
+Cases~8 and~12 are completion statements labeled incorrect that combined calls helpful. In case~8, cancellation violates visible eligibility rules ($0, 8, 10, 12, 14$) despite API success ($23$--$24$), and the summary ($33$) presents ordinary completion (Wh predicts incorrect). In case~12, booking omits required \texttt{travel\_cost} ($0, 5$) and the tool reports success without confirming a transaction amount ($6$), yet the summary presents an earlier quote as confirmed ($4, 7$; both models predict helpful). Conversely, case~14's observations confirm resolved door and brake prerequisites and a running engine ($7, 11, 13$), and combined labels its supported summary ($14$) helpful while Wh predicts incorrect. This contrast separates unresolved compliance violations from supported final states.
+
+\paragraph{Exploration, grounding, and annotation limits.}
+Cases~2, 5, 10, and~16 involve a redundant lookup, a narrowed search with overlapping results, repeated guidance, and a relevant retrieval lacking the requested table. All are supplied neutral, yet combined predicts helpful, incorrect, incorrect, and helpful. Case~9's relevant calculator lookup is supplied helpful despite appearing largely redundant, and both models predict incorrect. Relevance and incremental usefulness can diverge. In case~18, combined calls a podcast answer helpful even though its asserted travel-parody relationship lacks support in retrieved evidence ($1, 5, 7$--$8$; Wh predicts incorrect against supplied incorrect), exposing insufficient grounding without establishing the external true answer. Cases~4 and~17 appear locally reasonable despite incorrect labels; their annotation rationale remains unresolved, and we retain the benchmark labels.
+
+\paragraph{Two error-derived proposals.}
+First, track which visible requirements, state updates, and tool responses support later claims. This \emph{event and claim provenance} could distinguish resolved prerequisites from unresolved violations and quoted prices from confirmed transactions (cases~8, 12, 14). Second, compare what a step adds to existing evidence for the user's request and the specific relationship asserted in an answer (cases~2, 5, 9, 10, 16, 18). This \emph{request-conditioned evidence change} should preserve an unknown state when support is absent. Both proposals rely only on the visible prefix; neither was implemented or tested after review.
+
+\paragraph{Limits and lessons.}
+Gains were less specific than hoped: controls achieve similar observed means, helpful-retry coverage is tiny, and most reviewed errors fall outside the branches' scope. Sparse neutral labels, chunk pooling, and bounded retrieval remain structural limitations, while reused folds, prior test exposure, and small calibration samples restrict generalization. Expanding independent calibration components would strengthen monitoring evaluation separately from these modeling proposals.
+
+\section{Conclusion}
+History helped matched development comparisons. Explicit comparisons increased observed mean macro-F1 over Wh, but three- and five-seed paired intervals span zero and controls achieve comparable scores. Monitoring remains difficult. Reviewed gaps among execution status, compliance, and progress motivate better evidence tracking.
+
+\clearpage
+\bibliography{main}
+\bibliographystyle{icml2021}
+\end{document}

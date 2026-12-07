@@ -1,0 +1,11 @@
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+datasets==5.0.0
+huggingface-hub==0.36.2
+matplotlib==3.10.7
+joblib==1.5.2
+pytest==8.4.2
+pypdf==6.1.3
+

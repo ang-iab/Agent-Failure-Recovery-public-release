@@ -1,0 +1,18 @@
+{
+  "calibration_targets_strict_monotonic": true,
+  "five_seed_sample_sd_verified": true,
+  "fold_roles_component_disjoint": true,
+  "git_head_unchanged": "64dd9bf457bf5c56f656a0cb20fa801b7094dc4e",
+  "new_banks": 48,
+  "new_outer_inferences": 24,
+  "old_models_reused": 36,
+  "original_test_access": false,
+  "passed": true,
+  "polished_report_unchanged": true,
+  "prediction_label_provenance_joins": 119180,
+  "prior_artifact_size_mtime_unchanged": 4981,
+  "protected_sha256_unchanged": 3429,
+  "seconds": 6.608847873983905,
+  "selection_before_calibration_before_evaluation": true,
+  "verification_script_sha256": "dda222e1c45a33179eb5c765ca2bd4574b4ee59bf7f09704ea1f0383b0a3af88"
+}

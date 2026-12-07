@@ -1,0 +1,14 @@
+{
+  "cost_caveats": "CPU bank process times are not parallel elapsed wall time; archived GRU uses a different device. Historical chunk encoding excludes component-cache encoding and total construction. No end-to-end efficiency claim.",
+  "historical_chunk_encoder_seconds": 103.22427536826581,
+  "historical_total_memory_construction_seconds": null,
+  "isolated_reproduction_banks": 1,
+  "max_process_rss_kib": 1240404,
+  "new_bank_mean_seconds": 12.327345830237512,
+  "new_banks": 120,
+  "new_encoder_calls": 0,
+  "new_outer_prediction_seconds_including_loading_and_input_preparation": 11.371768213110045,
+  "new_training_and_selection_process_seconds": 1479.2814996285015,
+  "reference_banks_reused": 15,
+  "training_only_sanity_steps": 24
+}

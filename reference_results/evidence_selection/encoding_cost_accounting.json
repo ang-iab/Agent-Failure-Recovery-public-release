@@ -1,0 +1,39 @@
+{
+  "dev_original_component_encoding_seconds": 20.738326200284064,
+  "independent_fresh_message_cache_profile": {
+    "cache_condition": "cold message-chunk cache; warm current q/action components and pretrained encoder files",
+    "candidate_provenance_identical": true,
+    "classifier_inference_seconds_including_cache_and_checkpoint_load": 1.3148981826379895,
+    "construction_seconds_internal": 134.75314163137227,
+    "dev_inference_examples": 1227,
+    "encoded_unique_chunks": 17349,
+    "encoder_seconds": 101.92546171043068,
+    "limits": "Batch stage rebuild, not online latency. Warm current-component cache has separate measured original train/dev encoding cost. Shared GPU load affects timing; no end-to-end speed superiority claim.",
+    "maximum_probability_difference_from_original_dev": 1.1102230246251565e-16,
+    "measured_stage_wall_seconds": 153.04319987259805,
+    "peak_gpu_allocated_bytes_feature_build": 1430440960,
+    "source_feature_construction_examples": 7186,
+    "subprocess_feature_build_seconds_including_loads": 148.4128602789715
+  },
+  "joint_packet_encoding": [
+    {
+      "encoding_seconds": 33.01217952929437,
+      "history": false,
+      "n": 7186,
+      "packet_sha256": "be2f212de7044f74daacd2ca9931a0a088a380668410a41579474ed4e5d47cf0",
+      "parameters": 109486464,
+      "trainable_encoder_parameters": 0
+    },
+    {
+      "encoding_seconds": 42.10416110884398,
+      "history": true,
+      "n": 7186,
+      "packet_sha256": "df8b7ea89c686a64f877723b83ecdc854715e30388b20d78e7f6989b2d191b2a",
+      "parameters": 109486464,
+      "trainable_encoder_parameters": 0
+    }
+  ],
+  "limits": "Frozen current components and per-message chunks are reused across models. Original total first-build chunk timer unavailable due to documented bug; the independent fresh-message-cache rebuild records valid whole-stage timing with current-component caches explicitly warm. CPU RSS unavailable for early screening. Inference includes model loading where applicable, GPU timings depend on shared hardware load. Encoding, retrieval, and classifier costs must not be conflated.",
+  "message_chunk_encoding_seconds": 103.22427536826581,
+  "train_original_component_encoding_seconds": 129.96388252452016
+}

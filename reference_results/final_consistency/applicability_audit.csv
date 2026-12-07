@@ -1,0 +1,11 @@
+partition,domain,steps,components,schema_available_steps,schema_available_components,schema_violation_steps,schema_violation_components,revision_available_steps,revision_available_components,prior_structured_error_steps,prior_structured_error_components,capped_steps,capped_components,both_unavailable_steps
+screen_fit,all,5238,110,1037,30,15,4,184,13,3,3,0,0,4017
+screen_fit,bfcl,1585,30,1037,30,15,4,0,0,0,0,0,0,548
+screen_fit,gaia_dev,919,30,0,0,0,0,81,12,3,3,0,0,838
+screen_fit,hotpotqa,445,30,0,0,0,0,0,0,0,0,0,0,445
+screen_fit,tau2,2289,20,0,0,0,0,103,1,0,0,0,0,2186
+screen_selection,all,1227,30,200,7,6,2,46,5,1,1,0,0,981
+screen_selection,bfcl,320,7,200,7,6,2,0,0,0,0,0,0,120
+screen_selection,gaia_dev,252,8,0,0,0,0,5,3,1,1,0,0,247
+screen_selection,hotpotqa,77,7,0,0,0,0,0,0,0,0,0,0,77
+screen_selection,tau2,578,8,0,0,0,0,41,2,0,0,0,0,537
