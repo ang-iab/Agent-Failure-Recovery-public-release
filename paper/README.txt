@@ -23,6 +23,9 @@ false-alarm rates. The completed AI-assisted reviews are limited diagnostics.
 
 This package builds the paper, not experiments. See the repository README for
 permitted train/dev artifacts and reproduction. The original test stays locked.
-The paper's older repository URL must be replaced only once the intended public
-repository exists and its contents/access have been verified. No upload, public
-repository, submission or license choice was made by release preparation.
+Published code and paper: https://github.com/ang-iab/Agent-Failure-Recovery-public-release
+The Code footnote links to that destination; the dataset link is unchanged.
+The project's own code uses the existing MIT license (Copyright 2026 Ang Qi).
+Instructor-template and other third-party notices remain unchanged. This package
+contains paper sources only; external checkpoint/cache artifacts are not hosted
+with it. Publication does not submit materials to the course portal.

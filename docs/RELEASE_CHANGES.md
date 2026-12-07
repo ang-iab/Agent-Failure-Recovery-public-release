@@ -1,5 +1,9 @@
 # Changes made for local release preparation
 
+This is the historical preparation record. Current publication and MIT-license
+status are documented in [PUBLICATION_HANDOFF.md](PUBLICATION_HANDOFF.md) and
+[LICENSE_DECISION.md](LICENSE_DECISION.md); the paper now links to the public repository.
+
 The candidate comes from the **actual working tree**, source commit
 `3b551b0c34ab96b3ec04a76ceb1b7759e4a5f8b5`, which was clean at inspection.
 Ignored caches and the supplied paper were inspected separately. It is not a

@@ -1,6 +1,6 @@
 # History-Aware Agent Error Detection
 
-**Ang Qi · USC CSCI 467 · local release candidate**
+**Ang Qi · USC CSCI 467 · public final release**
 
 Predict an agent step as incorrect/harmful (−1), neutral/exploratory (0), or
 correct/helpful (+1), after its action and immediate visible tool results.
@@ -9,9 +9,8 @@ This is offline detection research, not an agent-repair system.
 
 Read [the final paper](paper/final_report.pdf), [reproduction instructions](docs/REPRODUCING.md),
 [artifact inventory](docs/ARTIFACTS.md), and [publication handoff](docs/PUBLICATION_HANDOFF.md).
-The intended public repository name is `history-aware-agent-error-detection`.
-This candidate has not been pushed or published; the paper's earlier repository
-link is not evidence that this release is remotely available.
+Published repository: [Agent-Failure-Recovery-public-release](https://github.com/ang-iab/Agent-Failure-Recovery-public-release).
+Use the annotated `csci467-final` tag for the verified submission version.
 
 ## Findings and models
 
@@ -96,5 +95,7 @@ are in [REPRODUCING.md](docs/REPRODUCING.md) and [ARTIFACTS.md](docs/ARTIFACTS.m
 
 Source provenance and per-file hashes are in `RELEASE_MANIFEST.json`. Original
 research Git history, datasets, model files, caches, environments, raw traces,
-credentials, and personal judgments are excluded. The project license is **not
-yet selected**; see [LICENSE_DECISION.md](docs/LICENSE_DECISION.md) before publication.
+credentials, and personal judgments are excluded. The project's own code is
+distributed under the [MIT license](LICENSE), copyright (c) 2026 Ang Qi.
+Third-party materials retain their applicable terms and notices; see
+[license scope](docs/LICENSE_DECISION.md).

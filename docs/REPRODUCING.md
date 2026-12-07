@@ -1,8 +1,8 @@
 # Reproducing this release
 
-Run from the candidate root, with `PYTHONPATH` unset. Use the README installation.
+Run from the repository root, with `PYTHONPATH` unset. Use the README installation.
 `reference_results/` is immutable evidence; new outputs go to ignored `results/`,
-`artifacts/`, and `build/`. Use a separate fresh candidate copy for a full rerun.
+`artifacts/`, and `build/`. Use a separate fresh checkout for a full rerun.
 Do not mix regenerated checkpoints with archived hashes. Never execute the legacy
 all-split preprocessing or original-test experiment commands.
 

@@ -1,29 +1,40 @@
-# Publication handoff
+# Public release status and submission handoff
 
-Prepared local candidate for **history-aware-agent-error-detection**. No public
-repository was created; no commit, push, visibility change, upload or submission
-was performed during release preparation. No authenticated remote-access check
-was performed; neither grader access nor the current remote's contents/visibility
-is established by this candidate.
+The project is published as **Agent-Failure-Recovery-public-release**:
+<https://github.com/ang-iab/Agent-Failure-Recovery-public-release>.
+The paper's Code link points to this repository. The project's own code uses the
+existing MIT license, Copyright (c) 2026 Ang Qi; third-party terms remain separate.
+Use the annotated `csci467-final` tag to identify the verified submission version.
 
-Before publication:
+The publication correction restores six reviewed aggregate/provenance files that
+an unanchored ignore rule omitted. They total 8,364 bytes and match the earlier
+release manifest exactly. The root runtime `data/` stays ignored. LICENSE and all
+intended release files are covered by the refreshed manifest; the manifest excludes
+its own bytes. The original research Git history, raw data, models, caches and
+personal review exports are not included.
 
-1. Choose the project license and confirm rights to distribute the code, paper,
-   instructor style files and any separately hosted artifacts. Keep original notices.
-2. Decide whether to host a permitted train/dev-only checkpoint/cache bundle.
-   Inventory and regeneration commands are supplied; no public bundle currently
-   exists in this release. Do not upload raw judgments, full raw traces or the
-   locked test. Record any eventual bundle URL and checksum after verifying it.
-3. Create the intended repository or another approved destination. Inspect the
-   exact candidate contents, initialize fresh Git if desired, then commit/push
-   only after author authorization. The old Git database is not included.
-4. Verify anonymous/grader retrieval of the actual revised source and required
-   artifacts. Update the paper's old `Agent-Failure-Recovery` URL only after the
-   new URL exists and is verified, then rebuild both PDF and flat Overleaf ZIP.
-5. Tag the inspected final version (suggested `csci467-final`) and submit through
-   the course channel. The current local archive is the release candidate,
-   not evidence of an accessible remote submission.
+## Reproduction and remaining grader limitations
 
-The eight completed extraction judgments are limited AI-assisted diagnostics;
-twelve are still pending/blank/unreviewed. Additional review is not a prerequisite
-for this fixed release. No further training or scientific changes are requested.
+- Included saved aggregates support table and paper reconstruction without data
+  or model access. The original test remains locked.
+- Archived checkpoint inference requires the external artifacts listed in
+  `manifests/external_artifacts.json`. The checkpoint/cache bundle is **not publicly
+  hosted**; a source-only clone does not provide archived model inference.
+- Full retraining from a fresh environment has **not been verified**. The documented
+  regeneration path and pinned inputs are distinct from the verified saved-output
+  and small historical checkpoint-fixture workflows.
+- Decide separately whether to provide a permitted train/dev-only artifact bundle;
+  publish any eventual URL/checksum only after verifying access and redistribution
+  terms. Never include the locked test, raw judgments or unnecessary raw traces.
+
+Before tagging, verification uses a fresh anonymous clone of the exact pushed
+commit: metadata tracking, all manifest sizes/hashes, LICENSE coverage, saved-table
+formatting, reporting checks, and access to the PDF/Overleaf package. Tag conflicts
+must be resolved explicitly, not by moving an existing tag silently.
+
+The author still submits the required materials through the course portal; no
+course submission is performed by repository publication. The eight completed
+extraction judgments remain limited AI-assisted diagnostics, with twelve entries
+pending/blank/unreviewed. No additional review or experiments are required for
+this fixed release. Historical execution records and protocols retain the names
+and publication status that applied when they were written.

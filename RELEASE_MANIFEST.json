@@ -1,11 +1,11 @@
 {
   "format_version": 1,
-  "release": "CSCI467 final local candidate",
-  "intended_repository_name": "history-aware-agent-error-detection",
+  "release": "CSCI467 final public release",
+  "intended_repository_name": "Agent-Failure-Recovery-public-release",
   "source_commit": "3b551b0c34ab96b3ec04a76ceb1b7759e4a5f8b5",
   "source_working_tree": "clean at export; ignored assets inventoried separately",
   "original_source_remote": "https://github.com/ang-iab/Agent-Failure-Recovery",
-  "remote_candidate_available": "unverified; no push performed",
+  "remote_candidate_available": "Public repository; initial main cloned anonymously; csci467-final identifies the verified submission version.",
   "supplied_paper_sha256": "a4fe2156e839428040c5dd6501047cb0fb5f2926e879fc80a1da17e06b05e39e",
   "external_artifact_inventory": "manifests/external_artifacts.json",
   "excluded": [
@@ -21,14 +21,24 @@
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 236,
-      "sha256": "28d579386eeb11f73c88e045ded8a5248901d00732485d83c9a974dd7ae7244f",
+      "bytes": 237,
+      "sha256": "a7c56477f2cf024508393ff7a5fe8ba0e69b0e9cbecfc83e5b1c7d2ae0597726",
       "source": "release-generated; see docs/RELEASE_CHANGES.md"
     },
     {
+      "path": "LICENSE",
+      "source_path": "LICENSE",
+      "source_repository": "https://github.com/ang-iab/Agent-Failure-Recovery-public-release.git",
+      "source_commit": "f1584ada9d64bf4d126c77eae277bba1ab6446eb",
+      "source_sha256": "92dc2d875654a17cf43ee88673d72542673f2a139c537d87a780815b4bb2549a",
+      "unchanged_from_source": true,
+      "bytes": 1063,
+      "sha256": "92dc2d875654a17cf43ee88673d72542673f2a139c537d87a780815b4bb2549a"
+    },
+    {
       "path": "README.md",
-      "bytes": 5929,
-      "sha256": "c9b629609927987acf1b6eda96daab55ddc99eaac743f157e7aee3ebc4e58371",
+      "bytes": 6004,
+      "sha256": "459cfdfaab5355650d1eafdab7eb9e5cb5a606e0c29f6c20f4607f65439b2a36",
       "source": "release-generated; see docs/RELEASE_CHANGES.md"
     },
     {
@@ -111,26 +121,26 @@
     },
     {
       "path": "docs/LICENSE_DECISION.md",
-      "bytes": 1003,
-      "sha256": "26ef01d29f83f405a93c9d8388505ca89655ef9b77e97278be4d4c43e3ece5b6",
+      "bytes": 1265,
+      "sha256": "5491c167650c2295948b3b302f66892f863e2da4585042da5679f4cae1debce5",
       "source": "release-generated; see docs/RELEASE_CHANGES.md"
     },
     {
       "path": "docs/PUBLICATION_HANDOFF.md",
-      "bytes": 1808,
-      "sha256": "620fe2b69a573fb5126d55b1c2e49ae5b38dfe2220c7795c33a17aa0f083b9ed",
+      "bytes": 2542,
+      "sha256": "41c61481fc4d008cc6e531e5d5c642b7931577558350a16276204cd9ccce7adc",
       "source": "release-generated; see docs/RELEASE_CHANGES.md"
     },
     {
       "path": "docs/RELEASE_CHANGES.md",
-      "bytes": 3133,
-      "sha256": "8a7e7030e53d8747ced90f2e6109f0a17c9f9272330a152a39f09c9942ae469d",
+      "bytes": 3381,
+      "sha256": "545377daa0cb5627cccb9623aa7c7867811e615ac669590990665bf260db3f4c",
       "source": "release-generated; see docs/RELEASE_CHANGES.md"
     },
     {
       "path": "docs/REPRODUCING.md",
-      "bytes": 8513,
-      "sha256": "7ab76ee0888f08dd053ffb53c239c986ab6c212a17d48bfe3d2bc1b409aa8d6e",
+      "bytes": 8508,
+      "sha256": "6d0230587d99fdb840fc838a6a22242861c049a6861b2ef55981c0d2d141b5be",
       "source": "release-generated; see docs/RELEASE_CHANGES.md"
     },
     {
@@ -223,21 +233,21 @@
     },
     {
       "path": "paper/CSCI467_Final_Overleaf.zip",
-      "bytes": 30778,
-      "sha256": "bb44dca883683843cbf09d0d15927a2814407101d77c293c9085a346813a63ad",
+      "bytes": 30921,
+      "sha256": "ef325aa9227198820e3dabca70d227577f3faf9700e57a04c5afd6f74f753a2e",
       "source": "release-generated; see docs/RELEASE_CHANGES.md"
     },
     {
       "path": "paper/README.txt",
-      "bytes": 1854,
-      "sha256": "ac8a4efcb9766e7a09fa773e87ac7c79bde95d43b1b7f69305f60c486b766e79",
+      "bytes": 2095,
+      "sha256": "d42effd2bfce4fdcc1a91e1a881c9b0832f85b71357c248e962e6d8c8b40ddab",
       "source": "supplied paper ZIP",
       "source_sha256": "ef159778efd0b7d4b15b194af19dee747a5d3506018dc411b85b5b0dfe0380c5"
     },
     {
       "path": "paper/final_report.pdf",
-      "bytes": 87659,
-      "sha256": "1b03e7b306ccbd9319a34bbd94bb749e772be7ee87dcd84df154bb3ecfaf0351",
+      "bytes": 87595,
+      "sha256": "596c82d8ef7f2355aadf03caf63c99d9fee228208da1ef2115285aaeefe0955d",
       "source": "release-generated; see docs/RELEASE_CHANGES.md"
     },
     {
@@ -263,8 +273,8 @@
     },
     {
       "path": "paper/main.tex",
-      "bytes": 32933,
-      "sha256": "8417e4859c0862ad14a3c1a7f44198ea4919cbf6760386b6271e07bd3a000879",
+      "bytes": 32978,
+      "sha256": "5219841d25b05c5f512e120d55345b4f3182904e18be6478b46ed575dec08529",
       "source": "supplied paper ZIP",
       "source_sha256": "8152fb75cb47d189ebf05957118033176f82b1ac567b3e6b94b878a510118374"
     },
@@ -1782,6 +1792,33 @@
       "previous_document_sha256": "af64ac4f629193c4272f6ad3c4f551fd407799c272bde5790510c24a1cc0fd9d",
       "document_sha256": "7ab76ee0888f08dd053ffb53c239c986ab6c212a17d48bfe3d2bc1b409aa8d6e",
       "paper_and_scientific_files_changed": false
+    },
+    {
+      "scope": "Publication metadata recovery, public link and license-status correction",
+      "utc": "2026-12-07T06:14:02.941311+00:00",
+      "starting_public_commit": "f1584ada9d64bf4d126c77eae277bba1ab6446eb",
+      "restored_metadata_files": [
+        "reference_results/data/audit.json",
+        "reference_results/data/download_manifest.json",
+        "reference_results/data/labels_by_split_domain.csv",
+        "reference_results/data/length_statistics.csv",
+        "reference_results/data/processed_manifest.json",
+        "reference_results/data/summary.csv"
+      ],
+      "scientific_implementation_or_values_changed": false,
+      "paper_change": "Code footnote destination and concise clickable label only; Data link, table bodies, author and style preserved"
     }
-  ]
+  ],
+  "publication_provenance": {
+    "repository_url": "https://github.com/ang-iab/Agent-Failure-Recovery-public-release",
+    "starting_public_main_commit": "f1584ada9d64bf4d126c77eae277bba1ab6446eb",
+    "final_tag": "csci467-final",
+    "previous_intended_repository_name": "history-aware-agent-error-detection",
+    "previous_release_status": "CSCI467 final local candidate",
+    "previous_remote_availability_statement": "unverified; no push performed",
+    "metadata_recovery": "Six existing reviewed files recovered exactly from the prepared release; no regeneration",
+    "metadata_total_bytes": 8364,
+    "license": "Existing MIT LICENSE, Copyright (c) 2026 Ang Qi, unchanged",
+    "verification_rule": "Exact pushed commit must pass anonymous-clone inventory/report checks before annotated tagging"
+  }
 }

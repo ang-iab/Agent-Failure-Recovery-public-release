@@ -1,0 +1,118 @@
+{
+  "alignment": "zero-based index into original messages; all and only assistants",
+  "alignment_exact_trajectories": 1000,
+  "domain_query_group_allocations": {
+    "bfcl": {
+      "dev": 7,
+      "test": 8,
+      "train": 35
+    },
+    "gaia_dev": {
+      "dev": 8,
+      "test": 7,
+      "train": 35
+    },
+    "hotpotqa": {
+      "dev": 7,
+      "test": 8,
+      "train": 35
+    },
+    "tau2": {
+      "dev": 8,
+      "test": 7,
+      "train": 35
+    }
+  },
+  "duplicate_question_components": [
+    [
+      "tau2_telecom:34",
+      "tau2_telecom:39",
+      "tau2_telecom:40",
+      "tau2_telecom:41",
+      "tau2_telecom:42",
+      "tau2_telecom:43",
+      "tau2_telecom:44",
+      "tau2_telecom:45",
+      "tau2_telecom:46",
+      "tau2_telecom:47",
+      "tau2_telecom:48",
+      "tau2_telecom:49"
+    ]
+  ],
+  "duplicate_question_overlap": 0,
+  "excluded_state_messages": 1105,
+  "excluded_user_tool_calls": 391,
+  "history_window": 3,
+  "leakage_groups": 189,
+  "message_schemas": [
+    {
+      "count": 3445,
+      "keys": [
+        "content",
+        "role"
+      ],
+      "role": "assistant"
+    },
+    {
+      "count": 5064,
+      "keys": [
+        "content",
+        "role",
+        "tool_calls"
+      ],
+      "role": "assistant"
+    },
+    {
+      "count": 2105,
+      "keys": [
+        "content",
+        "role"
+      ],
+      "role": "system"
+    },
+    {
+      "count": 5582,
+      "keys": [
+        "content",
+        "name",
+        "role",
+        "tool_call_id"
+      ],
+      "role": "tool"
+    },
+    {
+      "count": 278,
+      "keys": [
+        "content",
+        "role"
+      ],
+      "role": "tool"
+    },
+    {
+      "count": 3195,
+      "keys": [
+        "content",
+        "role"
+      ],
+      "role": "user"
+    },
+    {
+      "count": 391,
+      "keys": [
+        "content",
+        "role",
+        "tool_calls"
+      ],
+      "role": "user"
+    }
+  ],
+  "query_groups": 200,
+  "question_consistency_within_query_group": true,
+  "seed": 467,
+  "task_overlap": 0,
+  "total_labeled_steps": 8509,
+  "total_trajectories": 1000,
+  "trajectories_per_query_group": [
+    5
+  ]
+}
